@@ -22,7 +22,7 @@ export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
   const filteredTattoos = filter === 'todos' ? tattoos : tattoos.filter((t) => t.style === filter);
 
   return (
-    <div>
+    <div data-grab="true">
       <div className="flex justify-center flex-wrap gap-2 mb-8">
         {styles.map((style) => (
           <Button
