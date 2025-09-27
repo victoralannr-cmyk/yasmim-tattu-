@@ -10,11 +10,11 @@ import { cn } from '@/lib/utils';
 import { useState } from 'react';
 
 const navLinks = [
-  { href: '/', label: 'Home' },
-  { href: '/portfolio', label: 'Portfólio' },
-  { href: '/sobre', label: 'Sobre' },
-  { href: '/agendamento', label: 'Agendamento' },
-  { href: '/contato', label: 'Contato' },
+  { href: '/', label: 'INÍCIO' },
+  { href: '/sobre', label: 'O ESTÚDIO' },
+  { href: '/portfolio', label: 'GALERIA' },
+  { href: '/agendamento', label: 'ORÇAMENTO' },
+  { href: '/contato', label: 'CONTATO' },
 ];
 
 export default function Header() {
