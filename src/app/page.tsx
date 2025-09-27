@@ -32,12 +32,13 @@ export default function Home() {
                         src={tattoo.src}
                         alt={tattoo.alt}
                         fill
-                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                        className="object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
                         data-ai-hint={tattoo.aiHint}
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent" />
-                      <div className="absolute bottom-4 left-4 text-white">
-                        <p className="font-bold capitalize text-lg">{tattoo.style}</p>
+                      <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out" />
+                      <div className="absolute inset-0 flex flex-col items-center justify-center p-4 text-center text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out">
+                        <h3 className="font-bold text-xl capitalize drop-shadow-md">{tattoo.alt}</h3>
+                        <p className="text-sm uppercase tracking-widest text-primary font-semibold">{tattoo.style}</p>
                       </div>
                     </div>
                   </CardContent>
