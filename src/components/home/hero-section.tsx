@@ -44,7 +44,7 @@ export default function HeroSection() {
           <Sprout className="h-10 w-10 text-primary" />
         </div>
         <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-black text-primary-foreground tracking-tight">
-          Inked Soul
+          Yasmin Tatto
         </h1>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
           Arte na pele, história na alma.
