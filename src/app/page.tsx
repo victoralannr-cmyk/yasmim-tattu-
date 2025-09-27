@@ -5,8 +5,8 @@ import { Card, CardContent } from '@/components/ui/card';
 import { ArrowRight } from 'lucide-react';
 import { portfolioImages } from '@/lib/portfolio-data';
 import placeholderImages from '@/lib/placeholder-images.json';
+import HeroSection from '@/components/home/hero-section';
 
-const heroImage = placeholderImages.placeholderImages.find(p => p.id === 'hero-artist-action');
 const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
 
 export default function Home() {
@@ -14,32 +14,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col">
-      {/* Hero Section */}
-      <section className="relative h-screen w-full flex items-center justify-center text-center text-primary-foreground">
-        {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            fill
-            className="object-cover"
-            priority
-            data-ai-hint={heroImage.imageHint}
-          />
-        )}
-        <div className="absolute inset-0 bg-black/60" />
-        <div className="relative z-10 flex flex-col items-center p-4"
-          style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.7)' }}>
-          <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold text-primary animate-fade-in-down">
-            Inked Soul
-          </h1>
-          <p className="mt-4 text-xl md:text-2xl max-w-2xl animate-fade-in-up delay-300">
-            Arte na pele, história na alma.
-          </p>
-          <Button asChild size="lg" className="mt-8 animate-fade-in-up delay-500">
-            <Link href="/agendamento">Agende sua sessão</Link>
-          </Button>
-        </div>
-      </section>
+      <HeroSection />
 
       {/* Featured Portfolio */}
       <section id="portfolio" className="py-16 md:py-24 bg-background">
