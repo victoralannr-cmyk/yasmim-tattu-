@@ -4,65 +4,65 @@
 
 @layer base {
   :root {
-    --background: 220 26% 10%;
-    --foreground: 210 20% 98%;
+    --background: 1 73% 18%; /* #4c0d0c */
+    --foreground: 338 100% 92%; /* adjusted from #ffd4e2 for text */
 
-    --card: 220 26% 12%;
-    --card-foreground: 210 20% 98%;
+    --card: 1 73% 20%;
+    --card-foreground: 338 100% 92%;
 
-    --popover: 220 26% 10%;
-    --popover-foreground: 210 20% 98%;
+    --popover: 1 73% 18%;
+    --popover-foreground: 338 100% 92%;
 
-    --primary: 45 93% 58%;
-    --primary-foreground: 220 20% 10%;
+    --primary: 338 100% 92%; /* #ffd4e2 */
+    --primary-foreground: 1 73% 18%;
 
-    --secondary: 215 28% 17%;
-    --secondary-foreground: 210 20% 98%;
+    --secondary: 338 100% 85%;
+    --secondary-foreground: 1 73% 18%;
 
-    --muted: 215 28% 17%;
-    --muted-foreground: 218 11% 65%;
+    --muted: 1 73% 22%;
+    --muted-foreground: 338 50% 75%;
 
-    --accent: 215 28% 17%;
-    --accent-foreground: 210 20% 98%;
+    --accent: 338 100% 88%;
+    --accent-foreground: 1 73% 18%;
 
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 20% 98%;
 
-    --border: 215 28% 17%;
-    --input: 215 28% 17%;
-    --ring: 45 93% 58%;
+    --border: 1 73% 25%;
+    --input: 1 73% 25%;
+    --ring: 338 100% 92%;
 
     --radius: 0.5rem;
   }
 
   .dark {
-    --background: 220 26% 10%;
-    --foreground: 210 20% 98%;
+    --background: 1 73% 18%; /* #4c0d0c */
+    --foreground: 338 100% 92%; /* adjusted from #ffd4e2 for text */
 
-    --card: 220 26% 12%;
-    --card-foreground: 210 20% 98%;
+    --card: 1 73% 20%;
+    --card-foreground: 338 100% 92%;
 
-    --popover: 220 26% 10%;
-    --popover-foreground: 210 20% 98%;
+    --popover: 1 73% 18%;
+    --popover-foreground: 338 100% 92%;
 
-    --primary: 45 93% 58%;
-    --primary-foreground: 220 20% 10%;
+    --primary: 338 100% 92%; /* #ffd4e2 */
+    --primary-foreground: 1 73% 18%;
 
-    --secondary: 215 28% 17%;
-    --secondary-foreground: 210 20% 98%;
+    --secondary: 338 100% 85%;
+    --secondary-foreground: 1 73% 18%;
 
-    --muted: 215 28% 17%;
-    --muted-foreground: 218 11% 65%;
+    --muted: 1 73% 22%;
+    --muted-foreground: 338 50% 75%;
 
-    --accent: 215 28% 17%;
-    --accent-foreground: 210 20% 98%;
+    --accent: 338 100% 88%;
+    --accent-foreground: 1 73% 18%;
 
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 20% 98%;
 
-    --border: 215 28% 17%;
-    --input: 215 28% 17%;
-    --ring: 45 93% 58%;
+    --border: 1 73% 25%;
+    --input: 1 73% 25%;
+    --ring: 338 100% 92%;
   }
 }
 
