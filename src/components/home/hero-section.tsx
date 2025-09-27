@@ -1,61 +1,49 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import { Sprout } from 'lucide-react';
 
-function AuroraBackground({
+function Spotlight({
   className,
   ...props
 }: React.HTMLProps<HTMLDivElement>) {
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-
-  useEffect(() => {
-    const handleMouseMove = (event: MouseEvent) => {
-      setMousePosition({ x: event.clientX, y: event.clientY });
-    };
-
-    window.addEventListener('mousemove', handleMouseMove);
-
-    return () => {
-      window.removeEventListener('mousemove', handleMouseMove);
-    };
-  }, []);
-
-  const x = mousePosition.x;
-  const y = mousePosition.y;
-
   return (
     <div
       className={cn(
-        'pointer-events-none absolute -inset-px opacity-20 transition duration-300',
+        'pointer-events-none absolute z-10 h-full w-full opacity-20',
         className
       )}
-      style={{
-        background: `radial-gradient(400px at ${x}px ${y}px, hsl(var(--primary) / 0.2), transparent 80%)`,
-      }}
       {...props}
-    />
+    >
+        <div className="absolute top-1/2 left-1/2 h-1/2 w-1/2 -translate-x-1/2 -translate-y-1/2">
+            <div
+            style={{
+                background:
+                'conic-gradient(from 90deg at 50% 50%,#00000000 0%,hsl(var(--primary)) 30%,#00000000 50%)',
+            }}
+            className="absolute bottom-0 left-[-50%] h-[200%] w-[200%] animate-[spin_10s_linear_infinite]"
+            />
+        </div>
+        <div className="absolute inset-0 h-full w-full bg-background [mask-image:radial-gradient(ellipse_at_center,transparent_30%,black)]" />
+    </div>
   );
 }
 
 export default function HeroSection() {
-  const [isClient, setIsClient] = useState(false);
-
-  useEffect(() => {
-    setIsClient(true);
-  }, []);
-  
   return (
     <section
-      className="relative h-screen w-full flex items-center justify-center text-center overflow-hidden"
+      className="relative h-[calc(100vh-56px)] w-full flex items-center justify-center text-center overflow-hidden"
     >
-      <AuroraBackground />
+      <Spotlight />
 
       {/* Content */}
-      <div className="relative z-10 flex flex-col items-center p-4">
-        <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-black text-primary-foreground tracking-tighter">
+      <div className="relative z-20 flex flex-col items-center p-4">
+        <div className="flex items-center justify-center mb-4">
+          <Sprout className="h-10 w-10 text-primary" />
+        </div>
+        <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-black text-primary-foreground tracking-tight">
           Inked Soul
         </h1>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
