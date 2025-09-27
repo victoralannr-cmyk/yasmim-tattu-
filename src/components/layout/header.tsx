@@ -11,7 +11,7 @@ import { useState } from 'react';
 
 const navLinks = [
   { href: '/', label: 'INÍCIO' },
-  { href: '/sobre', label: 'O ESTÚDIO' },
+  { href: '/sobre', label: 'ESTÚDIO' },
   { href: '/portfolio', label: 'GALERIA' },
   { href: '/agendamento', label: 'ORÇAMENTO' },
   { href: '/contato', label: 'CONTATO' },
