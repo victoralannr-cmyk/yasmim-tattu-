@@ -1,3 +1,4 @@
+
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -6,11 +7,13 @@ import { ArrowRight } from 'lucide-react';
 import { portfolioImages } from '@/lib/portfolio-data';
 import placeholderImages from '@/lib/placeholder-images.json';
 import HeroSection from '@/components/home/hero-section';
+import { cn } from '@/lib/utils';
 
 const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
 
 export default function Home() {
   const featuredPortfolio = portfolioImages.slice(0, 3);
+  const imageRatios = ['aspect-[3/4]', 'aspect-[4/3]', 'aspect-[3/4]'];
 
   return (
     <div className="flex flex-col">
@@ -22,12 +25,15 @@ export default function Home() {
           <h2 className="text-4xl md:text-5xl font-headline text-center text-primary mb-12">
             Portfólio em Destaque
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_1.25fr_1fr] gap-4 md:gap-8 items-center">
             {featuredPortfolio.map((tattoo, index) => (
               <Link href="/portfolio" key={tattoo.id}>
-                <Card className="overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300 group rounded-lg">
+                <Card className={cn(
+                  "overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300 group rounded-lg",
+                  index === 1 ? 'md:scale-110' : 'md:scale-90',
+                )}>
                   <CardContent className="p-0">
-                    <div className="aspect-square relative">
+                    <div className={cn('relative w-full', imageRatios[index])}>
                       <Image
                         src={tattoo.src}
                         alt={tattoo.alt}
@@ -35,8 +41,8 @@ export default function Home() {
                         className="object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
                         data-ai-hint={tattoo.aiHint}
                       />
-                      <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out" />
-                      <div className="absolute inset-0 flex flex-col items-center justify-center p-4 text-center text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out">
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out" />
+                      <div className="absolute bottom-0 left-0 p-6 text-white opacity-0 group-hover:opacity-100 transition-all duration-500 ease-in-out transform translate-y-4 group-hover:translate-y-0">
                         <h3 className="font-bold text-xl capitalize drop-shadow-md">{tattoo.alt}</h3>
                         <p className="text-sm uppercase tracking-widest text-primary font-semibold">{tattoo.style}</p>
                       </div>
@@ -46,7 +52,7 @@ export default function Home() {
               </Link>
             ))}
           </div>
-          <div className="text-center mt-12">
+          <div className="text-center mt-16">
             <Button asChild variant="outline">
               <Link href="/portfolio">Ver Galeria Completa <ArrowRight className="ml-2 h-4 w-4" /></Link>
             </Button>
