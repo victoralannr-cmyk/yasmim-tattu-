@@ -118,7 +118,7 @@ export default {
         'accordion-up': 'accordion-up 0.2s ease-out',
         'fade-in-up': 'fade-in-up 0.5s ease-out forwards',
         'fade-in-down': 'fade-in-down 0.5s ease-out forwards',
-        'marquee': 'marquee 40s linear infinite',
+        'marquee': 'marquee 25s linear infinite',
       },
     },
   },
