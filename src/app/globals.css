@@ -13,7 +13,7 @@
     --popover: 1 73% 18%;
     --popover-foreground: 338 100% 92%;
 
-    --primary: 338 100% 92%; /* #ffd4e2 */
+    --primary: 0 0% 64%; /* #a3a3a3 */
     --primary-foreground: 1 73% 18%;
 
     --secondary: 0 0% 64%; /* #a3a3a3 */
@@ -45,7 +45,7 @@
     --popover: 1 73% 18%;
     --popover-foreground: 338 100% 92%;
 
-    --primary: 338 100% 92%; /* #ffd4e2 */
+    --primary: 0 0% 64%; /* #a3a3a3 */
     --primary-foreground: 1 73% 18%;
 
     --secondary: 0 0% 64%; /* #a3a3a3 */
