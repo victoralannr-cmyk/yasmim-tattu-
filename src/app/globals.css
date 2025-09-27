@@ -16,8 +16,8 @@
     --primary: 338 100% 92%; /* #ffd4e2 */
     --primary-foreground: 1 73% 18%;
 
-    --secondary: 0 100% 8%; /* #290000 */
-    --secondary-foreground: 338 100% 92%;
+    --secondary: 0 0% 64%; /* #a3a3a3 */
+    --secondary-foreground: 1 73% 18%; /* #4c0d0c - a text color that works well with #a3a3a3 */
 
     --muted: 1 73% 22%;
     --muted-foreground: 338 50% 75%;
@@ -48,8 +48,8 @@
     --primary: 338 100% 92%; /* #ffd4e2 */
     --primary-foreground: 1 73% 18%;
 
-    --secondary: 0 100% 8%; /* #290000 */
-    --secondary-foreground: 338 100% 92%;
+    --secondary: 0 0% 64%; /* #a3a3a3 */
+    --secondary-foreground: 1 73% 18%; /* #4c0d0c */
 
     --muted: 1 73% 22%;
     --muted-foreground: 338 50% 75%;
