@@ -9,6 +9,7 @@ import { Menu, Sprout } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useState } from 'react';
 import { CustomButton } from '../ui/custom-button';
+import GhostAnimation from './ghost-animation';
 
 const navLinks = [
   { href: '/', label: 'INÍCIO' },
@@ -45,8 +46,14 @@ export default function Header() {
           <Sprout className="h-6 w-6 text-primary" />
           <span className="font-bold font-headline text-lg text-primary-foreground">Inked Soul</span>
         </Link>
-        <nav className="hidden md:flex flex-1 items-center space-x-6">
-          {navLinks.map((link) => (
+        <nav className="hidden md:flex flex-1 items-center justify-center space-x-6">
+          {navLinks.slice(0, 2).map((link) => (
+            <NavLink key={link.href} {...link} />
+          ))}
+          <div className="w-40 h-full flex items-center justify-center">
+            <GhostAnimation />
+          </div>
+          {navLinks.slice(2).map((link) => (
             <NavLink key={link.href} {...link} />
           ))}
         </nav>
@@ -70,6 +77,9 @@ export default function Header() {
                 {navLinks.map((link) => (
                   <NavLink key={`mobile-${link.href}`} {...link} />
                 ))}
+                <div className='flex justify-center pt-8'>
+                    <GhostAnimation />
+                </div>
               </div>
             </SheetContent>
           </Sheet>
