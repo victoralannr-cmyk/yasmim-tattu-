@@ -8,6 +8,7 @@ import { Menu, Sprout } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useState } from 'react';
 import { CustomButton } from '../ui/custom-button';
+import LoaderAnimation from './loader-animation';
 
 const navLinks = [
   { href: '/', label: 'INÍCIO' },
@@ -45,14 +46,19 @@ export default function Header() {
           <span className="font-bold font-headline text-lg text-primary-foreground">Yasmim Tattu</span>
         </Link>
         <nav className="hidden md:flex flex-1 items-center justify-center space-x-6">
-          {navLinks.map((link) => (
-            <NavLink key={link.href} {...link} />
-          ))}
+          <div className="flex-1 flex justify-start items-center space-x-6">
+            {navLinks.slice(0, 2).map((link) => (
+              <NavLink key={link.href} {...link} />
+            ))}
+          </div>
+          <LoaderAnimation />
+          <div className="flex-1 flex justify-end items-center space-x-6">
+            {navLinks.slice(2).map((link) => (
+              <NavLink key={link.href} {...link} />
+            ))}
+          </div>
         </nav>
-        <div className="flex flex-1 items-center justify-end">
-           <CustomButton asChild className="hidden md:flex !py-1.5 !px-4 !text-sm">
-            <Link href="/agendamento">Agendar Sessão</Link>
-          </CustomButton>
+        <div className="flex flex-1 items-center justify-end md:hidden">
           <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="md:hidden">
