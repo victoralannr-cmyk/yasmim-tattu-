@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { CustomButton } from '@/components/ui/custom-button';
+import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { Sprout } from 'lucide-react';
 
@@ -44,14 +44,14 @@ export default function HeroSection() {
           <Sprout className="h-10 w-10 text-primary" />
         </div>
         <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-black text-primary-foreground tracking-tight">
-          Yasmin Tatto
+          Inked Soul
         </h1>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
           Arte na pele, história na alma.
         </p>
-        <CustomButton asChild className="mt-8 animate-fade-in-up delay-500">
+        <Button asChild className="mt-8 animate-fade-in-up delay-500">
           <Link href="/agendamento">Agende sua sessão</Link>
-        </CustomButton>
+        </Button>
       </div>
     </section>
   );

@@ -11,7 +11,6 @@ import { format } from 'date-fns';
 import { ptBR } from 'date-fns/locale';
 
 import { Button } from '@/components/ui/button';
-import { CustomButton } from '@/components/ui/custom-button';
 import { Calendar } from '@/components/ui/calendar';
 import {
   Form,
@@ -58,10 +57,10 @@ const initialState = {
 function SubmitButton() {
   const { pending } = useFormStatus();
   return (
-    <CustomButton type="submit" disabled={pending} className="w-full">
+    <Button type="submit" disabled={pending} className="w-full">
       {pending ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
       {pending ? 'Enviando...' : 'Solicitar Agendamento'}
-    </CustomButton>
+    </Button>
   );
 }
 

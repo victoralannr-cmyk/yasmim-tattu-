@@ -1,6 +1,5 @@
 
 import { Button } from '@/components/ui/button';
-import { CustomButton } from '@/components/ui/custom-button';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
@@ -86,9 +85,9 @@ export default function Home() {
               <p className="mt-4 text-lg text-muted-foreground">
                 Com mais de uma década de experiência, nossa artista combina técnica apurada e sensibilidade para criar tatuagens que são verdadeiras obras de arte. Especializada em realismo e fine line, ela transforma suas ideias em traços eternos que contam sua história.
               </p>
-              <CustomButton asChild className="mt-8">
+              <Button asChild className="mt-8">
                 <Link href="/sobre">Conheça Mais <ArrowRight className="ml-2 h-4 w-4" /></Link>
-              </CustomButton>
+              </Button>
             </div>
           </div>
         </div>

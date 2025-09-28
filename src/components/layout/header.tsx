@@ -4,7 +4,6 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Button } from '@/components/ui/button';
-import { CustomButton } from '@/components/ui/custom-button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Sprout } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -12,9 +11,9 @@ import { useState } from 'react';
 
 const navLinks = [
   { href: '/', label: 'INÍCIO' },
-  { href: '/sobre', label: 'ESTÚDIO' },
-  { href: '/portfolio', label: 'GALERIA' },
-  { href: '/agendamento', label: 'ORÇAMENTO' },
+  { href: '/sobre', label: 'SOBRE' },
+  { href: '/portfolio', label: 'PORTFÓLIO' },
+  { href: '/agendamento', label: 'AGENDAMENTO' },
   { href: '/contato', label: 'CONTATO' },
 ];
 
@@ -51,9 +50,9 @@ export default function Header() {
           ))}
         </nav>
         <div className="flex flex-1 items-center justify-end">
-           <CustomButton asChild className="hidden md:flex">
+           <Button asChild className="hidden md:flex">
             <Link href="/agendamento">Agendar Sessão</Link>
-          </CustomButton>
+          </Button>
           <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="md:hidden">

@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { CustomButton } from '@/components/ui/custom-button';
 import { Instagram, Facebook, MapPin, Mail, Phone } from 'lucide-react';
 
 const socialLinks = [
