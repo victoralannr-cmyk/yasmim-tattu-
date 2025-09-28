@@ -330,8 +330,9 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  /* Make it smaller if needed */
-  transform: scale(0.6); 
+  width: 100%;
+  height: 100%;
+  transform: scale(3); /* Adjust scale to fill the container */
 }
 
 #synthwave {

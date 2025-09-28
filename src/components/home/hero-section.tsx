@@ -5,39 +5,18 @@ import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { Sprout } from 'lucide-react';
 import { CustomButton } from '@/components/ui/custom-button';
-
-function Spotlight({
-  className,
-  ...props
-}: React.HTMLProps<HTMLDivElement>) {
-  return (
-    <div
-      className={cn(
-        'pointer-events-none absolute z-10 h-full w-full opacity-20',
-        className
-      )}
-      {...props}
-    >
-        <div className="absolute top-1/2 left-1/2 h-1/2 w-1/2 -translate-x-1/2 -translate-y-1/2">
-            <div
-            style={{
-                background:
-                'conic-gradient(from 90deg at 50% 50%,#00000000 0%,hsl(var(--primary)) 30%,#00000000 50%)',
-            }}
-            className="absolute bottom-0 left-[-50%] h-[200%] w-[200%] animate-[spin_10s_linear_infinite]"
-            />
-        </div>
-        <div className="absolute inset-0 h-full w-full bg-background [mask-image:radial-gradient(ellipse_at_center,transparent_30%,black)]" />
-    </div>
-  );
-}
+import SynthwaveAnimation from '../layout/synthwave-animation';
 
 export default function HeroSection() {
   return (
     <section
       className="relative h-[calc(100vh-56px)] w-full flex items-center justify-center text-center overflow-hidden"
     >
-      <Spotlight />
+      <div className="absolute inset-0 z-0 opacity-40">
+        <SynthwaveAnimation />
+      </div>
+      <div className="absolute inset-0 h-full w-full bg-background [mask-image:radial-gradient(ellipse_at_center,transparent_30%,black)]" />
+
 
       {/* Content */}
       <div className="relative z-20 flex flex-col items-center p-4">
@@ -51,7 +30,7 @@ export default function HeroSection() {
           Arte na pele, história na alma.
         </p>
         <CustomButton asChild className="mt-8 animate-fade-in-up delay-500">
-          <Link href="/agendamento">Agende sua sessão</Link>
+          <Link href="/agendamento">Agendar Sessão</Link>
         </CustomButton>
       </div>
     </section>
