@@ -7,9 +7,9 @@ import FloatingWhatsApp from '@/components/layout/floating-whatsapp';
 import Cursor from '@/components/layout/cursor';
 
 export const metadata: Metadata = {
-  title: 'Inked Soul - Arte na Pele, História na Alma',
+  title: 'Yasmim Tattu - Arte na Pele, História na Alma',
   description: 'Estúdio de tatuagem que transforma suas histórias em arte na pele. Agende sua sessão e eternize seus momentos.',
-  keywords: ['tatuagem', 'tatuadora', 'estúdio de tatuagem', 'arte na pele', 'Inked Soul', 'realismo', 'minimalista', 'old school'],
+  keywords: ['tatuagem', 'tatuadora', 'estúdio de tatuagem', 'arte na pele', 'Yasmim Tattu', 'realismo', 'minimalista', 'old school'],
 };
 
 export default function RootLayout({

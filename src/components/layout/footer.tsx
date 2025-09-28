@@ -29,7 +29,7 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm text-muted-foreground mb-4 md:mb-0">
-            &copy; {new Date().getFullYear()} Inked Soul. Todos os direitos reservados.
+            &copy; {new Date().getFullYear()} Yasmim Tattu. Todos os direitos reservados.
           </p>
           <div className="flex space-x-4">
             {socialLinks.map((social) => (

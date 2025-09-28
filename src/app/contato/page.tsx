@@ -25,7 +25,7 @@ const socialLinks = [
 ];
 
 export const metadata = {
-  title: 'Contato - Inked Soul',
+  title: 'Contato - Yasmim Tattu',
   description: 'Entre em contato, visite nosso estúdio. Encontre nosso endereço, redes sociais e canais de comunicação.',
 };
 
@@ -56,8 +56,8 @@ export default function ContatoPage() {
             <h2 className="text-2xl font-headline text-primary mb-4">Canais de Atendimento</h2>
              <div className="flex items-center space-x-4 mb-4">
               <Mail className="h-6 w-6 text-primary flex-shrink-0" />
-              <Link href="mailto:contato@inkedsoul.com" className="hover:text-primary transition-colors">
-                contato@inkedsoul.com
+              <Link href="mailto:contato@yasmimtattu.com" className="hover:text-primary transition-colors">
+                contato@yasmimtattu.com
               </Link>
             </div>
             <div className="flex items-center space-x-4">

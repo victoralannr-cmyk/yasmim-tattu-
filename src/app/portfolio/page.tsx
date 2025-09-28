@@ -2,7 +2,7 @@ import { portfolioImages } from '@/lib/portfolio-data';
 import PortfolioGallery from '@/components/portfolio/portfolio-gallery';
 
 export const metadata = {
-  title: 'Portfólio - Inked Soul',
+  title: 'Portfólio - Yasmim Tattu',
   description: 'Explore nossa galeria de tatuagens. Encontre inspiração em estilos como realismo, minimalista, old school e muito mais.',
 };
 

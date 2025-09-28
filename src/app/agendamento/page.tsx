@@ -1,7 +1,7 @@
 import AppointmentForm from '@/components/agendamento/appointment-form';
 
 export const metadata = {
-  title: 'Agendamento - Inked Soul',
+  title: 'Agendamento - Yasmim Tattu',
   description: 'Agende sua sessão de tatuagem. Preencha o formulário e vamos começar a criar sua próxima obra de arte.',
 };
 
