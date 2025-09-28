@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowRight, Paintbrush, Gem, WandSparkles } from 'lucide-react';
+import { CheckCircle, Gem, Paintbrush, WandSparkles } from 'lucide-react';
 import { portfolioImages } from '@/lib/portfolio-data';
 import placeholderImages from '@/lib/placeholder-images.json';
 import HeroSection from '@/components/home/hero-section';
@@ -31,6 +31,14 @@ const services = [
     description: 'Aplicação de piercings com segurança e joias de alta qualidade, além de orientação para cuidados.',
     link: '/contato'
   }
+];
+
+const differentiators = [
+    "40 anos de tradição",
+    "Reconhecimento internacional",
+    "Criações autorais exclusivas",
+    "Ambiente seguro e acolhedor",
+    "Autorizado pela ANVISA"
 ];
 
 export default function Home() {
@@ -65,8 +73,45 @@ export default function Home() {
         </div>
       </section>
 
+      {/* About Section */}
+      <section id="sobre" className="py-16 md:py-24 bg-card">
+        <div className="container mx-auto px-4">
+          <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+            <div className="w-full md:w-1/3">
+              {aboutImage && (
+                 <div className="aspect-square relative rounded-lg overflow-hidden shadow-2xl">
+                  <Image
+                    src={aboutImage.imageUrl}
+                    alt={aboutImage.description}
+                    fill
+                    className="object-cover"
+                    data-ai-hint={aboutImage.imageHint}
+                  />
+                 </div>
+              )}
+            </div>
+            <div className="w-full md:w-2/3 text-center md:text-left">
+              <h2 className="text-4xl md:text-5xl font-headline text-primary mb-6">
+                SOBRE NÓS
+              </h2>
+              <p className="mb-8 text-lg text-muted-foreground">
+                Muito além de um estúdio, a Led's Tattoo é um ícone da tatuagem na América Latina. Fundada por Sérgio Leds em 1982, une arte, segurança e inovação em Moema, São Paulo. Com mais de 40 anos de tradição, o estúdio oferece criações autorais, tatuagem estética reparadora, além de remoção a laser e piercing profissional com equipe especializada.
+              </p>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8">
+                  {differentiators.map((text, index) => (
+                      <li key={index} className="flex items-center">
+                          <CheckCircle className="h-5 w-5 text-primary mr-3 flex-shrink-0" />
+                          <span className="text-muted-foreground">{text}</span>
+                      </li>
+                  ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Featured Portfolio */}
-      <section id="portfolio" className="py-16 md:py-24 bg-card">
+      <section id="portfolio" className="py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl md:text-5xl font-headline text-center text-primary mb-12">
             Portfólio em Destaque
@@ -98,7 +143,7 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-card via-transparent to-card" />
+            <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-background via-transparent to-background" />
           </div>
           <div className="text-center mt-16">
              <Link href="/portfolio">
@@ -106,38 +151,6 @@ export default function Home() {
                   Ver Galeria Completa
                 </CustomButton>
               </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* About Section */}
-      <section id="sobre" className="py-16 md:py-24 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
-            <div className="w-full md:w-1/3">
-              {aboutImage && (
-                 <div className="aspect-square relative rounded-lg overflow-hidden shadow-2xl">
-                  <Image
-                    src={aboutImage.imageUrl}
-                    alt={aboutImage.description}
-                    fill
-                    className="object-cover"
-                    data-ai-hint={aboutImage.imageHint}
-                  />
-                 </div>
-              )}
-            </div>
-            <div className="w-full md:w-2/3 text-center md:text-left">
-              <h2 className="text-4xl md:text-5xl font-headline text-primary">
-                Sobre a Artista
-              </h2>
-              <p className="mt-4 text-lg text-muted-foreground">
-                Com mais de uma década de experiência, nossa artista combina técnica apurada e sensibilidade para criar tatuagens que são verdadeiras obras de arte. Especializada em realismo e fine line, ela transforma suas ideias em traços eternos que contam sua história.
-              </p>
-              <CustomButton asChild className="mt-8">
-                <Link href="/sobre">Conheça Mais <ArrowRight className="ml-2 h-4 w-4" /></Link>
-              </CustomButton>
-            </div>
           </div>
         </div>
       </section>
