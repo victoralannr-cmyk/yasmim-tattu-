@@ -2,8 +2,8 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Card, CardContent } from '@/components/ui/card';
-import { ArrowRight } from 'lucide-react';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { ArrowRight, Paintbrush, Gem, WandSparkles } from 'lucide-react';
 import { portfolioImages } from '@/lib/portfolio-data';
 import placeholderImages from '@/lib/placeholder-images.json';
 import HeroSection from '@/components/home/hero-section';
@@ -12,6 +12,27 @@ import { CustomButton } from '@/components/ui/custom-button';
 
 const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
 
+const services = [
+  {
+    icon: <WandSparkles className="h-10 w-10 text-primary" />,
+    title: 'TATUAGENS EXCLUSIVAS',
+    description: 'Criação de desenhos únicos e personalizados, desenvolvidos especialmente para você.',
+    link: '/portfolio'
+  },
+  {
+    icon: <Paintbrush className="h-10 w-10 text-primary" />,
+    title: 'REFORMAS E COBERTURAS',
+    description: 'Transforme tatuagens antigas ou indesejadas em novas obras de arte.',
+    link: '/portfolio'
+  },
+  {
+    icon: <Gem className="h-10 w-10 text-primary" />,
+    title: 'PIERCING E AFTERCARE',
+    description: 'Aplicação de piercings com segurança e joias de alta qualidade, além de orientação para cuidados.',
+    link: '/contato'
+  }
+];
+
 export default function Home() {
   const featuredPortfolio = portfolioImages.slice(0, 6);
   
@@ -19,10 +40,28 @@ export default function Home() {
     <div className="flex flex-col">
       <HeroSection />
 
-      {/* New empty section */}
+      {/* Services Section */}
       <section className="py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4">
-          {/* This section is intentionally left empty. */}
+          <h2 className="text-4xl md:text-5xl font-headline text-center text-primary mb-12">
+            CONHEÇA OS NOSSOS SERVIÇOS
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {services.map((service) => (
+              <Card key={service.title} className="bg-card border-border/60 text-center flex flex-col items-center p-8 rounded-lg shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
+                <CardHeader className="p-0 mb-4">
+                  {service.icon}
+                </CardHeader>
+                <CardTitle className="text-xl font-headline text-foreground mb-3">{service.title}</CardTitle>
+                <CardContent className="p-0 flex-grow">
+                  <p className="text-muted-foreground">{service.description}</p>
+                </CardContent>
+                <CustomButton asChild className="mt-6">
+                  <Link href={service.link}>Saiba Mais</Link>
+                </CustomButton>
+              </Card>
+            ))}
+          </div>
         </div>
       </section>
 
