@@ -79,7 +79,7 @@
 
 .custom-button {
   position: relative;
-  padding: 13px 35px;
+  padding: 10px 20px;
   background: #f5ddb7;
   font-size: 17px;
   font-weight: 900;
@@ -146,7 +146,7 @@
 }
 
 .custom-button:hover {
-  padding: 13px 25px;
+  padding: 10px 20px;
   border-radius: 8px 8px 24px 24px;
 }
 
