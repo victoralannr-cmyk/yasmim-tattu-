@@ -6,6 +6,7 @@ import { cn } from '@/lib/utils';
 import { Sprout } from 'lucide-react';
 import { CustomButton } from '@/components/ui/custom-button';
 import SynthwaveAnimation from '../layout/synthwave-animation';
+import AnimatedBorderButton from '../ui/animated-border-button';
 
 export default function HeroSection() {
   return (
@@ -29,9 +30,9 @@ export default function HeroSection() {
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
           Arte na pele, história na alma.
         </p>
-        <CustomButton asChild className="mt-8 animate-fade-in-up delay-500">
+        <AnimatedBorderButton asChild className="mt-8 animate-fade-in-up delay-500">
           <Link href="/agendamento">Agendar Sessão</Link>
-        </CustomButton>
+        </AnimatedBorderButton>
       </div>
     </section>
   );
