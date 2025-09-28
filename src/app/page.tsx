@@ -48,31 +48,6 @@ export default function Home() {
     <div className="flex flex-col">
       <HeroSection />
 
-      {/* Services Section */}
-      <section className="py-16 md:py-24 bg-background">
-        <div className="container mx-auto px-4">
-          <h2 className="text-4xl md:text-5xl font-headline text-center text-primary mb-12">
-            CONHEÇA OS NOSSOS SERVIÇOS
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {services.map((service) => (
-              <Card key={service.title} className="bg-card border-border/60 text-center flex flex-col items-center p-8 rounded-lg shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
-                <CardHeader className="p-0 mb-4">
-                  {service.icon}
-                </CardHeader>
-                <CardTitle className="text-xl font-headline text-foreground mb-3">{service.title}</CardTitle>
-                <CardContent className="p-0 flex-grow">
-                  <p className="text-muted-foreground">{service.description}</p>
-                </CardContent>
-                <CustomButton asChild className="mt-6">
-                  <Link href={service.link}>Saiba Mais</Link>
-                </CustomButton>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* About Section */}
       <section id="sobre" className="py-16 md:py-24 bg-card">
         <div className="container mx-auto px-4">
@@ -106,6 +81,31 @@ export default function Home() {
                   ))}
               </ul>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section className="py-16 md:py-24 bg-background">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl md:text-5xl font-headline text-center text-primary mb-12">
+            CONHEÇA OS NOSSOS SERVIÇOS
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {services.map((service) => (
+              <Card key={service.title} className="bg-card border-border/60 text-center flex flex-col items-center p-8 rounded-lg shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
+                <CardHeader className="p-0 mb-4">
+                  {service.icon}
+                </CardHeader>
+                <CardTitle className="text-xl font-headline text-foreground mb-3">{service.title}</CardTitle>
+                <CardContent className="p-0 flex-grow">
+                  <p className="text-muted-foreground">{service.description}</p>
+                </CardContent>
+                <CustomButton asChild className="mt-6">
+                  <Link href={service.link}>Saiba Mais</Link>
+                </CustomButton>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
