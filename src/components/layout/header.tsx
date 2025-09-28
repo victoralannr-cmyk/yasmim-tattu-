@@ -9,7 +9,7 @@ import { Menu, Sprout } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useState } from 'react';
 import { CustomButton } from '../ui/custom-button';
-import GhostAnimation from './ghost-animation';
+import EyeAnimation from './eye-animation';
 
 const navLinks = [
   { href: '/', label: 'INÍCIO' },
@@ -51,7 +51,7 @@ export default function Header() {
             <NavLink key={link.href} {...link} />
           ))}
           <div className="w-40 h-full flex items-center justify-center">
-            <GhostAnimation />
+            <EyeAnimation />
           </div>
           {navLinks.slice(2).map((link) => (
             <NavLink key={link.href} {...link} />
@@ -78,7 +78,7 @@ export default function Header() {
                   <NavLink key={`mobile-${link.href}`} {...link} />
                 ))}
                 <div className='flex justify-center pt-8'>
-                    <GhostAnimation />
+                    <EyeAnimation />
                 </div>
               </div>
             </SheetContent>
