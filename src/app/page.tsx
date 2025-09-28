@@ -10,6 +10,7 @@ import HeroSection from '@/components/home/hero-section';
 import { cn } from '@/lib/utils';
 import { CustomButton } from '@/components/ui/custom-button';
 import AnimatedBorderButton from '@/components/ui/animated-border-button';
+import ShinyButton from '@/components/ui/shiny-button';
 
 const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
 
@@ -56,9 +57,11 @@ export default function Home() {
             <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-card via-transparent to-card" />
           </div>
           <div className="text-center mt-16">
-            <AnimatedBorderButton asChild>
-              <Link href="/portfolio">Ver Galeria Completa <ArrowRight className="ml-2 h-4 w-4" /></Link>
-            </AnimatedBorderButton>
+             <Link href="/portfolio">
+                <ShinyButton>
+                  Ver Galeria Completa
+                </ShinyButton>
+              </Link>
           </div>
         </div>
       </section>
