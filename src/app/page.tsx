@@ -9,8 +9,6 @@ import placeholderImages from '@/lib/placeholder-images.json';
 import HeroSection from '@/components/home/hero-section';
 import { cn } from '@/lib/utils';
 import { CustomButton } from '@/components/ui/custom-button';
-import AnimatedBorderButton from '@/components/ui/animated-border-button';
-import ShinyButton from '@/components/ui/shiny-button';
 
 const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
 
@@ -58,9 +56,9 @@ export default function Home() {
           </div>
           <div className="text-center mt-16">
              <Link href="/portfolio">
-                <ShinyButton>
+                <CustomButton>
                   Ver Galeria Completa
-                </ShinyButton>
+                </CustomButton>
               </Link>
           </div>
         </div>

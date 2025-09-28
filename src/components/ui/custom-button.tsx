@@ -47,24 +47,20 @@ const CustomButton = React.forwardRef<HTMLButtonElement, ButtonProps>(
           React.cloneElement(child, {
             children: (
               <>
+                {/* @ts-ignore */}
+                {child.props.children}
                 <LeafIcon iconClass="icon-1" />
                 <LeafIcon iconClass="icon-2" />
                 <LeafIcon iconClass="icon-3" />
-                <LeafIcon iconClass="icon-4" />
-                <LeafIcon iconClass="icon-5" />
-                {/* @ts-ignore */}
-                {child.props.children}
               </>
             ),
           })
         ) : (
           <>
+            {children}
             <LeafIcon iconClass="icon-1" />
             <LeafIcon iconClass="icon-2" />
             <LeafIcon iconClass="icon-3" />
-            <LeafIcon iconClass="icon-4" />
-            <LeafIcon iconClass="icon-5" />
-            {children}
           </>
         )}
       </Comp>
