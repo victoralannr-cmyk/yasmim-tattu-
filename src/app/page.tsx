@@ -55,9 +55,9 @@ export default function Home() {
             <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-card via-transparent to-card" />
           </div>
           <div className="text-center mt-16">
-            <CustomButton asChild>
+            <Button asChild>
               <Link href="/portfolio">Ver Galeria Completa <ArrowRight className="ml-2 h-4 w-4" /></Link>
-            </CustomButton>
+            </Button>
           </div>
         </div>
       </section>
