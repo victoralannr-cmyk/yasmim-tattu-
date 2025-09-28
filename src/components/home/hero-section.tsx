@@ -10,7 +10,7 @@ import SynthwaveAnimation from '../layout/synthwave-animation';
 export default function HeroSection() {
   return (
     <section
-      className="relative h-[calc(100vh-56px)] w-full flex items-center justify-center text-center overflow-hidden"
+      className="relative h-[calc(100vh-56px)] w-full flex items-center justify-start text-left overflow-hidden"
     >
       <div className="absolute inset-0 z-0 opacity-40">
         <SynthwaveAnimation />
@@ -19,7 +19,7 @@ export default function HeroSection() {
 
 
       {/* Content */}
-      <div className="relative z-20 flex flex-col items-center p-4">
+      <div className="relative z-20 flex flex-col items-start p-4 md:p-8 lg:p-12 container mx-auto">
         <div className="flex items-center justify-center mb-4">
           <Sprout className="h-10 w-10 text-primary" />
         </div>
