@@ -8,6 +8,7 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Sprout } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useState } from 'react';
+import { CustomButton } from '../ui/custom-button';
 
 const navLinks = [
   { href: '/', label: 'INÍCIO' },
@@ -50,9 +51,9 @@ export default function Header() {
           ))}
         </nav>
         <div className="flex flex-1 items-center justify-end">
-           <Button asChild className="hidden md:flex">
+           <CustomButton asChild className="hidden md:flex">
             <Link href="/agendamento">Agendar Sessão</Link>
-          </Button>
+          </CustomButton>
           <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="md:hidden">

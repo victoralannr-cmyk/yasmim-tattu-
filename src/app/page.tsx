@@ -86,9 +86,9 @@ export default function Home() {
               <p className="mt-4 text-lg text-muted-foreground">
                 Com mais de uma década de experiência, nossa artista combina técnica apurada e sensibilidade para criar tatuagens que são verdadeiras obras de arte. Especializada em realismo e fine line, ela transforma suas ideias em traços eternos que contam sua história.
               </p>
-              <Button asChild className="mt-8">
+              <CustomButton asChild className="mt-8">
                 <Link href="/sobre">Conheça Mais <ArrowRight className="ml-2 h-4 w-4" /></Link>
-              </Button>
+              </CustomButton>
             </div>
           </div>
         </div>

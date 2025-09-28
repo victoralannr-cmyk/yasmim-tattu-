@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { Sprout } from 'lucide-react';
+import { CustomButton } from '@/components/ui/custom-button';
 
 function Spotlight({
   className,
@@ -49,9 +50,9 @@ export default function HeroSection() {
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
           Arte na pele, história na alma.
         </p>
-        <Button asChild className="mt-8 animate-fade-in-up delay-500">
+        <CustomButton asChild className="mt-8 animate-fade-in-up delay-500">
           <Link href="/agendamento">Agende sua sessão</Link>
-        </Button>
+        </CustomButton>
       </div>
     </section>
   );
