@@ -50,7 +50,7 @@ export default function Header() {
           ))}
         </nav>
         <div className="flex flex-1 items-center justify-end">
-           <CustomButton asChild className="hidden md:flex">
+           <CustomButton asChild className="hidden md:flex !py-1.5 !px-4 !text-sm">
             <Link href="/agendamento">Agendar Sessão</Link>
           </CustomButton>
           <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
