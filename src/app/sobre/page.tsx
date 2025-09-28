@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Button } from '@/components/ui/button';
+import { CustomButton } from '@/components/ui/custom-button';
 import Link from 'next/link';
 import placeholderImages from '@/lib/placeholder-images.json';
 import { CheckCircle } from 'lucide-react';
@@ -59,9 +59,9 @@ export default function SobrePage() {
               ))}
           </ul>
 
-          <Button asChild size="lg" className="mt-8">
+          <CustomButton asChild className="mt-8">
             <Link href="/agendamento">Vamos criar juntos?</Link>
-          </Button>
+          </CustomButton>
         </div>
       </div>
     </div>
