@@ -1,4 +1,5 @@
 
+
 'use client';
 
 import Link from 'next/link';
@@ -9,7 +10,7 @@ import { Menu, Sprout } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useState } from 'react';
 import { CustomButton } from '../ui/custom-button';
-import EyeAnimation from './eye-animation';
+import SynthwaveAnimation from './synthwave-animation';
 
 const navLinks = [
   { href: '/', label: 'INÍCIO' },
@@ -51,7 +52,7 @@ export default function Header() {
             <NavLink key={link.href} {...link} />
           ))}
           <div className="w-40 h-full flex items-center justify-center">
-            <EyeAnimation />
+            <SynthwaveAnimation />
           </div>
           {navLinks.slice(2).map((link) => (
             <NavLink key={link.href} {...link} />
@@ -78,7 +79,7 @@ export default function Header() {
                   <NavLink key={`mobile-${link.href}`} {...link} />
                 ))}
                 <div className='flex justify-center pt-8'>
-                    <EyeAnimation />
+                    <SynthwaveAnimation />
                 </div>
               </div>
             </SheetContent>
