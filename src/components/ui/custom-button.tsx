@@ -39,16 +39,34 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 const CustomButton = React.forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, asChild = false, children, ...props }, ref) => {
     const Comp = asChild ? Slot : 'button';
+    const child = asChild ? React.Children.only(children) as React.ReactElement : children;
+
     return (
       <Comp className={cn('custom-button', className)} ref={ref} {...props}>
-        <>
-          <LeafIcon iconClass="icon-1" />
-          <LeafIcon iconClass="icon-2" />
-          <LeafIcon iconClass="icon-3" />
-          <LeafIcon iconClass="icon-4" />
-          <LeafIcon iconClass="icon-5" />
-          {children}
-        </>
+        {asChild ? (
+          React.cloneElement(child, {
+            children: (
+              <>
+                <LeafIcon iconClass="icon-1" />
+                <LeafIcon iconClass="icon-2" />
+                <LeafIcon iconClass="icon-3" />
+                <LeafIcon iconClass="icon-4" />
+                <LeafIcon iconClass="icon-5" />
+                {/* @ts-ignore */}
+                {child.props.children}
+              </>
+            ),
+          })
+        ) : (
+          <>
+            <LeafIcon iconClass="icon-1" />
+            <LeafIcon iconClass="icon-2" />
+            <LeafIcon iconClass="icon-3" />
+            <LeafIcon iconClass="icon-4" />
+            <LeafIcon iconClass="icon-5" />
+            {children}
+          </>
+        )}
       </Comp>
     );
   }

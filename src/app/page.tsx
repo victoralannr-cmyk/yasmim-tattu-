@@ -8,6 +8,7 @@ import { portfolioImages } from '@/lib/portfolio-data';
 import placeholderImages from '@/lib/placeholder-images.json';
 import HeroSection from '@/components/home/hero-section';
 import { cn } from '@/lib/utils';
+import { CustomButton } from '@/components/ui/custom-button';
 
 const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
 
@@ -54,9 +55,9 @@ export default function Home() {
             <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-card via-transparent to-card" />
           </div>
           <div className="text-center mt-16">
-            <Button asChild variant="outline">
+            <CustomButton asChild>
               <Link href="/portfolio">Ver Galeria Completa <ArrowRight className="ml-2 h-4 w-4" /></Link>
-            </Button>
+            </CustomButton>
           </div>
         </div>
       </section>

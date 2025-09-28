@@ -7,6 +7,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import type { Tattoo } from '@/lib/portfolio-data';
 import { cn } from '@/lib/utils';
+import { CustomButton } from '../ui/custom-button';
 
 type PortfolioGalleryProps = {
   tattoos: Tattoo[];
@@ -25,14 +26,24 @@ export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
     <div data-grab="true">
       <div className="flex justify-center flex-wrap gap-2 mb-8">
         {styles.map((style) => (
-          <Button
-            key={style}
-            variant={filter === style ? 'default' : 'secondary'}
-            onClick={() => setFilter(style)}
-            className="capitalize"
-          >
-            {style}
-          </Button>
+          filter === style ? (
+            <Button
+              key={style}
+              variant='default'
+              onClick={() => setFilter(style)}
+              className="capitalize"
+            >
+              {style}
+            </Button>
+          ) : (
+            <CustomButton
+              key={style}
+              onClick={() => setFilter(style)}
+              className="capitalize"
+            >
+              {style}
+            </CustomButton>
+          )
         ))}
       </div>
 
