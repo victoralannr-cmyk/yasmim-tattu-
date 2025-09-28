@@ -19,6 +19,13 @@ export default function Home() {
     <div className="flex flex-col">
       <HeroSection />
 
+      {/* New empty section */}
+      <section className="py-16 md:py-24 bg-background">
+        <div className="container mx-auto px-4">
+          {/* This section is intentionally left empty. */}
+        </div>
+      </section>
+
       {/* Featured Portfolio */}
       <section id="portfolio" className="py-16 md:py-24 bg-card">
         <div className="container mx-auto px-4">
