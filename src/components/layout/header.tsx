@@ -43,7 +43,10 @@ export default function Header() {
       <div className="container flex h-14 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Sprout className="h-6 w-6 text-primary" />
-          <span className="font-script text-2xl font-bold text-primary">Yasmim Tattu</span>
+          <span className={cn(
+            "font-script text-2xl font-bold",
+            "text-vintage-effect"
+          )}>Yasmim Tattu</span>
         </Link>
         <nav className="hidden md:flex flex-1 items-center justify-center space-x-6">
           <div className="flex-1 flex justify-start items-center space-x-6">
@@ -70,7 +73,10 @@ export default function Header() {
               <div className="flex flex-col space-y-4 p-4">
                 <Link href="/" className="mb-4 flex items-center space-x-2" onClick={() => setIsSheetOpen(false)}>
                    <Sprout className="h-6 w-6 text-primary" />
-                   <span className="font-script text-2xl font-bold text-primary">Yasmim Tattu</span>
+                   <span className={cn(
+                      "font-script text-2xl font-bold",
+                      "text-vintage-effect"
+                   )}>Yasmim Tattu</span>
                 </Link>
                 {navLinks.map((link) => (
                   <NavLink key={`mobile-${link.href}`} {...link} />

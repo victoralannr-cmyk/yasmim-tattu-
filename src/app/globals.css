@@ -1109,3 +1109,13 @@
     transform: rotate(720deg);
   }
 }
+
+.text-vintage-effect {
+    color: hsl(var(--accent));
+    text-shadow: 
+        -1px -1px 1px hsl(var(--background)),
+        1px 1px 1px hsl(var(--primary) / 0.8),
+        2px 2px 3px hsl(var(--primary) / 0.6),
+        3px 3px 5px hsl(var(--secondary) / 0.4),
+        4px 4px 8px hsl(var(--secondary) / 0.2);
+}
