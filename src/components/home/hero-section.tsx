@@ -23,7 +23,7 @@ export default function HeroSection() {
         <div className="flex items-center justify-center mb-4">
           <Sprout className="h-10 w-10 text-primary" />
         </div>
-        <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-black text-primary tracking-tight">
+        <h1 className="font-script text-6xl md:text-8xl lg:text-9xl font-black text-primary tracking-tight">
           Yasmim Tattu
         </h1>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
