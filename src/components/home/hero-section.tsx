@@ -24,8 +24,8 @@ export default function HeroSection() {
           <Sprout className="h-10 w-10 text-primary" />
         </div>
         <h1 className={cn(
-          "font-script text-6xl md:text-8xl lg:text-9xl font-black tracking-tight",
-          "text-vintage-effect"
+          "text-6xl md:text-8xl lg:text-9xl font-black tracking-tight",
+          "text-vintage-effect font-headline"
         )}>
           Yasmim Tattu
         </h1>

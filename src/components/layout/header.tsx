@@ -44,8 +44,8 @@ export default function Header() {
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Sprout className="h-6 w-6 text-primary" />
           <span className={cn(
-            "font-script text-2xl font-bold",
-            "text-vintage-effect"
+            "text-2xl font-bold",
+            "text-vintage-effect font-headline"
           )}>Yasmim Tattu</span>
         </Link>
         <nav className="hidden md:flex flex-1 items-center justify-center space-x-6">
@@ -74,8 +74,8 @@ export default function Header() {
                 <Link href="/" className="mb-4 flex items-center space-x-2" onClick={() => setIsSheetOpen(false)}>
                    <Sprout className="h-6 w-6 text-primary" />
                    <span className={cn(
-                      "font-script text-2xl font-bold",
-                      "text-vintage-effect"
+                      "text-2xl font-bold",
+                      "text-vintage-effect font-headline"
                    )}>Yasmim Tattu</span>
                 </Link>
                 {navLinks.map((link) => (

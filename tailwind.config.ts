@@ -12,7 +12,6 @@ export default {
       fontFamily: {
         body: ['Unbounded', 'sans-serif'],
         headline: ['Unbounded', 'sans-serif'],
-        script: ['Unbounded', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
