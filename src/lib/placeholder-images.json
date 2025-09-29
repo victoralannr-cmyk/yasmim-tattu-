@@ -13,6 +13,30 @@
       "imageHint": "woman portrait"
     },
     {
+      "id": "service-blackwork",
+      "description": "Intense blackwork tattoo on an arm.",
+      "imageUrl": "https://images.unsplash.com/photo-1615858052599-2a6773a4332b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFja3dvcmslMjB0YXR0b298ZW58MHx8fHwxNzYwMjgwMjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blackwork tattoo"
+    },
+    {
+      "id": "service-fineline",
+      "description": "Delicate fine line tattoo on a collarbone.",
+      "imageUrl": "https://images.unsplash.com/photo-1593105293561-a4f83b74b4e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaW5lJTIwbGluZSUyMHRhdHRvb3xlbnwwfHx8fDE3NjAyODAyMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fine line"
+    },
+    {
+      "id": "service-lettering",
+      "description": "Elegant lettering tattoo on a forearm.",
+      "imageUrl": "https://images.unsplash.com/photo-1579339396699-650050800d1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZXR0ZXJpbmclMjB0YXR0b298ZW58MHx8fHwxNzYwMjgwMjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lettering tattoo"
+    },
+    {
+      "id": "service-small",
+      "description": "Small, subtle tattoo behind the ear.",
+      "imageUrl": "https://images.unsplash.com/photo-1621873495862-1a1de0995c26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWFsbCUyMHRhdHRvb3xlbnwwfHx8fDE3NjAyODAyMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "small tattoo"
+    },
+    {
       "id": "portfolio-1",
       "description": "Realistic lion tattoo on a forearm.",
       "imageUrl": "https://images.unsplash.com/photo-1714787283988-2aaae0d9894f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaW9uJTIwdGF0dG9vfGVufDB8fHx8MTc1ODk0MDg0MHww&ixlib=rb-4.1.0&q=80&w=1080",

@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { CheckCircle, Gem, Paintbrush, WandSparkles } from 'lucide-react';
+import { CheckCircle, Gem, Paintbrush, WandSparkles, Star } from 'lucide-react';
 import { portfolioImages } from '@/lib/portfolio-data';
 import placeholderImages from '@/lib/placeholder-images.json';
 import HeroSection from '@/components/home/hero-section';
@@ -11,25 +11,35 @@ import { cn } from '@/lib/utils';
 import { CustomButton } from '@/components/ui/custom-button';
 
 const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
+const blackworkImage = placeholderImages.placeholderImages.find(p => p.id === 'service-blackwork');
+const finelineImage = placeholderImages.placeholderImages.find(p => p.id === 'service-fineline');
+const letteringImage = placeholderImages.placeholderImages.find(p => p.id === 'service-lettering');
+const smallImage = placeholderImages.placeholderImages.find(p => p.id === 'service-small');
 
 const services = [
   {
-    icon: <WandSparkles className="h-10 w-10 text-primary" />,
-    title: 'TATUAGENS EXCLUSIVAS',
-    description: 'Criação de desenhos únicos e personalizados, desenvolvidos especialmente para você.',
-    link: '/portfolio'
+    icon: blackworkImage && <Image src={blackworkImage.imageUrl} alt={blackworkImage.description} layout="fill" objectFit="cover" className="opacity-80 group-hover:opacity-100 transition-opacity" data-ai-hint={blackworkImage.imageHint} />,
+    title: 'Blackwork Autêntico',
+    description: 'Arte em preto sólido, com impacto e exclusividade.',
+    link: '/agendamento'
   },
   {
-    icon: <Paintbrush className="h-10 w-10 text-primary" />,
-    title: 'REFORMAS E COBERTURAS',
-    description: 'Transforme tatuagens antigas ou indesejadas em novas obras de arte.',
-    link: '/portfolio'
+    icon: finelineImage && <Image src={finelineImage.imageUrl} alt={finelineImage.description} layout="fill" objectFit="cover" className="opacity-80 group-hover:opacity-100 transition-opacity" data-ai-hint={finelineImage.imageHint} />,
+    title: 'Fine Line Delicado',
+    description: 'Traços finos e precisos para tatuagens elegantes e minimalistas.',
+    link: '/agendamento'
   },
   {
-    icon: <Gem className="h-10 w-10 text-primary" />,
-    title: 'PIERCING E AFTERCARE',
-    description: 'Aplicação de piercings com segurança e joias de alta qualidade, além de orientação para cuidados.',
-    link: '/contato'
+    icon: letteringImage && <Image src={letteringImage.imageUrl} alt={letteringImage.description} layout="fill" objectFit="cover" className="opacity-80 group-hover:opacity-100 transition-opacity" data-ai-hint={letteringImage.imageHint} />,
+    title: 'Lettering & Frases',
+    description: 'Escritas personalizadas, com significado e estilo único.',
+    link: '/agendamento'
+  },
+  {
+    icon: smallImage && <Image src={smallImage.imageUrl} alt={smallImage.description} layout="fill" objectFit="cover" className="opacity-80 group-hover:opacity-100 transition-opacity" data-ai-hint={smallImage.imageHint} />,
+    title: 'Pequenas Tatuagens',
+    description: 'Detalhes sutis e únicos, perfeitos para a primeira tattoo.',
+    link: '/agendamento'
   }
 ];
 
@@ -87,23 +97,29 @@ export default function Home() {
 
       {/* Services Section */}
       <section className="py-16 md:py-24 bg-background">
-        <div className="container mx-auto px-4">
-          <h2 className="text-4xl md:text-5xl font-headline text-center text-primary mb-12">
-            CONHEÇA OS NOSSOS SERVIÇOS
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {services.map((service) => (
-              <Card key={service.title} className="bg-card border-border/60 text-center flex flex-col items-center p-8 rounded-lg shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
-                <CardHeader className="p-0 mb-4">
+        <div className="container mx-auto px-4 text-center">
+          <div className="mb-12">
+              <p className="flex items-center justify-center text-lg text-primary font-semibold tracking-wider">
+                  <Star className="h-4 w-4 mr-2" />
+                  Yasmin Macedo – 5 anos de experiência
+                  <Star className="h-4 w-4 ml-2" />
+              </p>
+              <p className="text-muted-foreground mt-2">Blackwork & Fine Line • Atendimento com horário marcado • Crateús</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            {services.map((service, index) => (
+              <Card key={index} className="bg-card border-border/60 text-center flex flex-col group overflow-hidden rounded-lg shadow-lg hover:shadow-primary/20 transition-all duration-300">
+                <CardHeader className="p-0 relative h-48 w-full">
                   {service.icon}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
                 </CardHeader>
-                <CardTitle className="text-xl font-headline text-foreground mb-3">{service.title}</CardTitle>
-                <CardContent className="p-0 flex-grow">
-                  <p className="text-muted-foreground">{service.description}</p>
+                <CardContent className="p-6 flex flex-col flex-grow items-center justify-center">
+                  <CardTitle className="text-2xl font-headline text-foreground mb-3">{service.title}</CardTitle>
+                  <p className="text-muted-foreground flex-grow">{service.description}</p>
+                   <Button asChild className="mt-6 bg-primary hover:bg-primary/90 text-primary-foreground font-bold rounded-full px-8">
+                      <Link href={service.link}>Agende sua sessão</Link>
+                  </Button>
                 </CardContent>
-                <CustomButton asChild className="mt-6">
-                  <Link href={service.link}>Saiba Mais</Link>
-                </CustomButton>
               </Card>
             ))}
           </div>
@@ -111,7 +127,7 @@ export default function Home() {
       </section>
 
       {/* Featured Portfolio */}
-      <section id="portfolio" className="py-16 md:py-24 bg-background">
+      <section id="portfolio" className="py-16 md:py-24 bg-card">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl md:text-5xl font-headline text-center text-primary mb-12">
             Portfólio em Destaque
@@ -143,13 +159,13 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-background via-transparent to-background" />
+            <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-card via-transparent to-card" />
           </div>
           <div className="text-center mt-16">
              <Link href="/portfolio">
-                <CustomButton>
+                <Button variant="outline" size="lg">
                   Ver Galeria Completa
-                </CustomButton>
+                </Button>
               </Link>
           </div>
         </div>
