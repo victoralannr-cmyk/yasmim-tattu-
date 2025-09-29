@@ -12,7 +12,7 @@ export default {
       fontFamily: {
         body: ['Unbounded', 'sans-serif'],
         headline: ['Unbounded', 'sans-serif'],
-        script: ['Great Vibes', 'cursive'],
+        script: ['Unbounded', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
