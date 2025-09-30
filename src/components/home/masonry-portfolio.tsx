@@ -128,23 +128,27 @@ const MasonryPortfolio = ({
     preloadImages(items.map(i => i.img)).then(() => setImagesReady(true));
   }, [items]);
 
-  const grid = useMemo(() => {
-    if (!width) return [];
+  const { grid, containerHeight } = useMemo(() => {
+    if (!width) return { grid: [], containerHeight: 0 };
     
     const gap = 16;
     const colHeights = new Array(columns).fill(0);
     const columnWidth = (width - (columns - 1) * gap) / columns;
 
-    return items.map(child => {
+    const grid = items.map(child => {
       const col = colHeights.indexOf(Math.min(...colHeights));
       const x = columnWidth * col + col * gap;
-      const height = (child.height / child.width) * columnWidth; // Maintain aspect ratio
+      const height = (child.height / (child as any).width) * columnWidth; // Maintain aspect ratio
       const y = colHeights[col];
 
       colHeights[col] += height + gap;
 
       return { ...child, x, y, w: columnWidth, h: height };
     });
+    
+    const containerHeight = Math.max(...colHeights);
+
+    return { grid, containerHeight };
   }, [columns, items, width]);
 
   const hasMounted = useRef(false);
@@ -241,7 +245,7 @@ const MasonryPortfolio = ({
   };
 
   return (
-    <div ref={containerRef} className="list" style={{ height: Math.max(...(grid.map(i => i.y + i.h))) }}>
+    <div ref={containerRef} className="list" style={{ height: containerHeight }}>
       {grid.map(item => {
         return (
           <div
