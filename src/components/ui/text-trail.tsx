@@ -286,7 +286,6 @@ const TextTrail = ({
       mouse[1] += (target[1] - mouse[1]) * speed;
 
       quadMat.uniforms.mousePos.value.set(mouse[0], mouse[1]);
-      quadMat.uniforms.sampler.value = rt1.texture;
       quadMat.uniforms.time.value = clock.getElapsedTime();
       labelMat.uniforms.color.value.set(...persistColor.current);
 

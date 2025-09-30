@@ -9,6 +9,7 @@ import placeholderImages from '@/lib/placeholder-images.json';
 import HeroSection from '@/components/home/hero-section';
 import { cn } from '@/lib/utils';
 import { CustomButton } from '@/components/ui/custom-button';
+import BlurText from '@/components/ui/blur-text';
 
 const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
 const aboutBgImage = placeholderImages.placeholderImages.find(p => p.id === 'background-about-us');
@@ -74,9 +75,10 @@ export default function Home() {
           <div className="container mx-auto px-4 relative">
             <div className="flex flex-col items-center text-center">
               <div className="w-full max-w-4xl">
-                <h2 className="text-4xl md:text-5xl font-headline text-primary mb-6">
-                  SOBRE NÓS
-                </h2>
+                <BlurText
+                  text="SOBRE NÓS"
+                  className="text-4xl md:text-5xl font-headline text-primary mb-6 justify-center"
+                />
                 <p className="mb-8 text-lg text-muted-foreground">
                   Muito além de um estúdio, a Led's Tattoo é um ícone da tatuagem na América Latina. Fundada por Sérgio Leds em 1982, une arte, segurança e inovação em Moema, São Paulo. Com mais de 40 anos de tradição, o estúdio oferece criações autorais, tatuagem estética reparadora, além de remoção a laser e piercing profissional com equipe especializada.
                 </p>
@@ -127,9 +129,10 @@ export default function Home() {
       {/* Featured Portfolio */}
       <section id="portfolio" className="py-16 md:py-24 bg-card">
         <div className="container mx-auto px-4">
-          <h2 className="text-4xl md:text-5xl font-headline text-center text-primary mb-12">
-            Portfólio em Destaque
-          </h2>
+           <BlurText
+              text="Portfólio em Destaque"
+              className="text-4xl md:text-5xl font-headline text-primary mb-12 justify-center"
+            />
           <div className="relative w-full overflow-hidden">
             <div className="flex animate-marquee hover:pause">
               {[...featuredPortfolio, ...featuredPortfolio].map((tattoo, index) => (

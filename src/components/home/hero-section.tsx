@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 import { Sprout } from 'lucide-react';
 import { CustomButton } from '@/components/ui/custom-button';
 import SynthwaveAnimation from '../layout/synthwave-animation';
-import RotatingText from '../ui/rotating-text';
+import TextTrail from '../ui/text-trail';
 
 export default function HeroSection() {
   return (
@@ -24,13 +24,7 @@ export default function HeroSection() {
         <div className={cn(
           "w-full h-64",
         )}>
-           <RotatingText
-            texts={['Yasmim Tattu']}
-            mainClassName="text-6xl md:text-8xl font-headline uppercase"
-            loop={false}
-            auto={false}
-            staggerDuration={0.05}
-           />
+          <TextTrail text="Yasmim Tattu" />
         </div>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
           Arte na pele, história na alma.
