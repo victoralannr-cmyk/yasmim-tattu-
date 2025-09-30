@@ -26,7 +26,7 @@ export default function HeroSection() {
           "w-full h-auto",
         )}>
           <Image
-            src="https://i.postimg.cc/MKh3z38N/a5dbab3b-66e3-46b3-adf1-503272e01ceb.png"
+            src="https://i.postimg.cc/mkMS6R6m/a5dbab3b-66e3-46b3-adf1-503272e01ceb-removebg-preview.png"
             alt="Yasmim Tattu Logo"
             width={500}
             height={150}
