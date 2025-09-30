@@ -21,8 +21,8 @@ export default function HeroSection() {
 
       {/* Content */}
       <div className="relative z-20 flex flex-col items-start p-4 md:p-8 lg:p-12 container mx-auto">
-        <div className="flex items-center justify-center mb-4">
-          <Sprout className="h-10 w-10 text-primary" />
+        <div className="flex items-center justify-center mb-4 mx-auto">
+           <div className="loader h-12 w-12"></div>
         </div>
         <div className={cn(
           "w-full h-64",
