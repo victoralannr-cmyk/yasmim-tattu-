@@ -1,26 +1,26 @@
 'use client';
 
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, Sprout } from 'lucide-react';
+import { Menu, Sprout, Home, User, GalleryThumbnails, Calendar, Mail } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useState } from 'react';
-import { CustomButton } from '../ui/custom-button';
-import LoaderAnimation from './loader-animation';
 import FuzzyText from '../ui/fuzzy-text';
+import Dock from '../ui/dock';
 
 const navLinks = [
-  { href: '/', label: 'INÍCIO' },
-  { href: '/sobre', label: 'SOBRE' },
-  { href: '/portfolio', label: 'PORTFÓLIO' },
-  { href: '/agendamento', label: 'AGENDAMENTO' },
-  { href: '/contato', label: 'CONTATO' },
+  { href: '/', label: 'INÍCIO', icon: <Home /> },
+  { href: '/sobre', label: 'SOBRE', icon: <User /> },
+  { href: '/portfolio', label: 'PORTFÓLIO', icon: <GalleryThumbnails /> },
+  { href: '/agendamento', label: 'AGENDAMENTO', icon: <Calendar /> },
+  { href: '/contato', label: 'CONTATO', icon: <Mail /> },
 ];
 
 export default function Header() {
   const pathname = usePathname();
+  const router = useRouter();
   const [isSheetOpen, setIsSheetOpen] = useState(false);
 
   const NavLink = ({ href, label }: { href: string; label: string }) => {
@@ -38,6 +38,12 @@ export default function Header() {
       </Link>
     );
   };
+  
+  const dockItems = navLinks.map(link => ({
+    ...link,
+    onClick: () => router.push(link.href)
+  }));
+
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -61,17 +67,7 @@ export default function Header() {
           </div>
         </Link>
         <nav className="hidden md:flex flex-1 items-center justify-center space-x-6">
-          <div className="flex-1 flex justify-start items-center space-x-6">
-            {navLinks.slice(0, 2).map((link) => (
-              <NavLink key={link.href} {...link} />
-            ))}
-          </div>
-          <LoaderAnimation />
-          <div className="flex-1 flex justify-end items-center space-x-6">
-            {navLinks.slice(2).map((link) => (
-              <NavLink key={link.href} {...link} />
-            ))}
-          </div>
+          <Dock items={dockItems} />
         </nav>
         <div className="flex flex-1 items-center justify-end md:hidden">
           <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
