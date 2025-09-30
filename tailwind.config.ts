@@ -10,7 +10,7 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Unbounded', 'sans-serif'],
+        body: ['sans-serif'],
         headline: ['Unbounded', 'sans-serif'],
         code: ['monospace'],
       },
