@@ -7,7 +7,7 @@ const buildKeyframes = (from: any, steps: any[]) => {
 
   const keyframes: { [key: string]: any[] } = {};
   keys.forEach(k => {
-    keyframes[k] = [from[k as keyof typeof from], ...steps.map(s => s[k])];
+    keyframes[k as keyof typeof from] = [from[k as keyof typeof from], ...steps.map(s => s[k])];
   });
   return keyframes;
 };
