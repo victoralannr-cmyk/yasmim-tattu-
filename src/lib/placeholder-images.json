@@ -13,6 +13,12 @@
       "imageHint": "woman portrait"
     },
     {
+      "id": "background-about-us",
+      "description": "A painting of a fallen angel against a dark, reddish, cloudy background.",
+      "imageUrl": "https://storage.googleapis.com/stabl-media/67b7f14b-5777-4a00-ad06-e7e008c352a1.jpeg",
+      "imageHint": "fallen angel"
+    },
+    {
       "id": "service-blackwork",
       "description": "Intense blackwork tattoo on an arm.",
       "imageUrl": "https://images.unsplash.com/photo-1615858052599-2a6773a4332b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFja3dvcmslMjB0YXR0b298ZW58MHx8fHwxNzYwMjgwMjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",

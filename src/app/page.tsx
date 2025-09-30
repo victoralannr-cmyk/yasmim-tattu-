@@ -11,6 +11,7 @@ import { cn } from '@/lib/utils';
 import { CustomButton } from '@/components/ui/custom-button';
 
 const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
+const aboutBgImage = placeholderImages.placeholderImages.find(p => p.id === 'background-about-us');
 const blackworkImage = placeholderImages.placeholderImages.find(p => p.id === 'service-blackwork');
 const finelineImage = placeholderImages.placeholderImages.find(p => p.id === 'service-fineline');
 const letteringImage = placeholderImages.placeholderImages.find(p => p.id === 'service-lettering');
@@ -59,40 +60,37 @@ export default function Home() {
       <HeroSection />
 
       {/* About Section */}
-      <section id="sobre" className="py-16 md:py-24 bg-card">
-        <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
-            <div className="w-full md:w-1/3">
-              {aboutImage && (
-                 <div className="aspect-square relative rounded-lg overflow-hidden shadow-2xl">
-                  <Image
-                    src={aboutImage.imageUrl}
-                    alt={aboutImage.description}
-                    fill
-                    className="object-cover"
-                    data-ai-hint={aboutImage.imageHint}
-                  />
-                 </div>
-              )}
-            </div>
-            <div className="w-full md:w-2/3 text-center md:text-left">
-              <h2 className="text-4xl md:text-5xl font-headline text-primary mb-6">
-                SOBRE NÓS
-              </h2>
-              <p className="mb-8 text-lg text-muted-foreground">
-                Muito além de um estúdio, a Led's Tattoo é um ícone da tatuagem na América Latina. Fundada por Sérgio Leds em 1982, une arte, segurança e inovação em Moema, São Paulo. Com mais de 40 anos de tradição, o estúdio oferece criações autorais, tatuagem estética reparadora, além de remoção a laser e piercing profissional com equipe especializada.
-              </p>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8">
-                  {differentiators.map((text, index) => (
-                      <li key={index} className="flex items-center">
-                          <CheckCircle className="h-5 w-5 text-primary mr-3 flex-shrink-0" />
-                          <span className="text-muted-foreground">{text}</span>
-                      </li>
-                  ))}
-              </ul>
+      <section id="sobre" className="relative py-16 md:py-24 bg-card overflow-hidden">
+         {aboutBgImage && (
+            <Image
+              src={aboutBgImage.imageUrl}
+              alt={aboutBgImage.description}
+              fill
+              className="object-cover"
+              data-ai-hint={aboutBgImage.imageHint}
+            />
+          )}
+          <div className="absolute inset-0 bg-black/70"></div>
+          <div className="container mx-auto px-4 relative">
+            <div className="flex flex-col items-center text-center">
+              <div className="w-full max-w-4xl">
+                <h2 className="text-4xl md:text-5xl font-headline text-primary mb-6">
+                  SOBRE NÓS
+                </h2>
+                <p className="mb-8 text-lg text-muted-foreground">
+                  Muito além de um estúdio, a Led's Tattoo é um ícone da tatuagem na América Latina. Fundada por Sérgio Leds em 1982, une arte, segurança e inovação em Moema, São Paulo. Com mais de 40 anos de tradição, o estúdio oferece criações autorais, tatuagem estética reparadora, além de remoção a laser e piercing profissional com equipe especializada.
+                </p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8 max-w-2xl mx-auto">
+                    {differentiators.map((text, index) => (
+                        <li key={index} className="flex items-center justify-center sm:justify-start">
+                            <CheckCircle className="h-5 w-5 text-primary mr-3 flex-shrink-0" />
+                            <span className="text-muted-foreground">{text}</span>
+                        </li>
+                    ))}
+                </ul>
+              </div>
             </div>
           </div>
-        </div>
       </section>
 
       {/* Services Section */}
