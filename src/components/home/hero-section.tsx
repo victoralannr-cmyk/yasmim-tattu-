@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 import { Sprout } from 'lucide-react';
 import { CustomButton } from '@/components/ui/custom-button';
 import SynthwaveAnimation from '../layout/synthwave-animation';
-import TextTrail from '../ui/text-trail';
+import HeroLogo from './hero-logo';
 
 export default function HeroSection() {
   return (
@@ -22,9 +22,9 @@ export default function HeroSection() {
       {/* Content */}
       <div className="relative z-20 flex flex-col items-start p-4 md:p-8 lg:p-12 container mx-auto">
         <div className={cn(
-          "w-full h-64",
+          "w-full h-auto aspect-square max-w-md",
         )}>
-          <TextTrail text="Yasmim Tattu" />
+          <HeroLogo />
         </div>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
           Arte na pele, história na alma.
