@@ -25,8 +25,7 @@ export default function HeroSection() {
           <Sprout className="h-10 w-10 text-primary" />
         </div>
         <div className={cn(
-          "font-black tracking-tight w-full h-64",
-          "font-headline"
+          "w-full h-64",
         )}>
            <HeroLogo />
         </div>
