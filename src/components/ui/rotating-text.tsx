@@ -1,7 +1,7 @@
 'use client';
 
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useState, ReactNode } from 'react';
-import { motion, AnimatePresence, Transition } from 'motion/react';
+import { motion, AnimatePresence, Transition } from 'framer-motion';
 import { cn } from '@/lib/utils';
 import './rotating-text.css';
 
