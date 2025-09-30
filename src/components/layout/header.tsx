@@ -40,8 +40,8 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 items-center">
-        <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Sprout className="h-6 w-6 text-primary animate-spin" />
+        <Link href="/" className="mr-6 flex items-center space-x-4">
+          <div className="loader h-6 w-6 scale-50"></div>
           <div className={cn(
             "text-2xl font-bold",
             "font-headline"
@@ -74,7 +74,7 @@ export default function Header() {
             <SheetContent side="left">
               <div className="flex flex-col space-y-4 p-4">
                 <Link href="/" className="mb-4 flex items-center space-x-2" onClick={() => setIsSheetOpen(false)}>
-                   <Sprout className="h-6 w-6 text-primary animate-spin" />
+                   <div className="loader h-6 w-6 scale-50"></div>
                    <span className={cn(
                       "text-2xl font-bold",
                       "text-vintage-effect font-headline"
