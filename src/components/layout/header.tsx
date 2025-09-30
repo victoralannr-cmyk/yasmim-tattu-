@@ -9,6 +9,7 @@ import { cn } from '@/lib/utils';
 import { useState } from 'react';
 import { CustomButton } from '../ui/custom-button';
 import LoaderAnimation from './loader-animation';
+import FuzzyText from '../ui/fuzzy-text';
 
 const navLinks = [
   { href: '/', label: 'INÍCIO' },
@@ -43,10 +44,21 @@ export default function Header() {
       <div className="container flex h-14 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Sprout className="h-6 w-6 text-primary" />
-          <span className={cn(
+          <div className={cn(
             "text-2xl font-bold",
-            "text-vintage-effect font-headline"
-          )}>Yasmim Tattu</span>
+            "font-headline"
+          )}>
+            <FuzzyText
+              fontSize="1.5rem"
+              fontWeight={700}
+              fontFamily="Unbounded, sans-serif"
+              color="hsl(var(--foreground))"
+              baseIntensity={0.1}
+              hoverIntensity={0.2}
+            >
+              Yasmim Tattu
+            </FuzzyText>
+          </div>
         </Link>
         <nav className="hidden md:flex flex-1 items-center justify-center space-x-6">
           <div className="flex-1 flex justify-start items-center space-x-6">
