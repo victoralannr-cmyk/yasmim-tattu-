@@ -46,11 +46,11 @@ const services = [
 ];
 
 const differentiators = [
-    "40 anos de tradição",
-    "Reconhecimento internacional",
-    "Criações autorais exclusivas",
+    "Especialista em Blackwork e Fine Line",
+    "Criações com identidade e propósito",
+    "Design exclusivo e original",
     "Ambiente seguro e acolhedor",
-    "Autorizado pela ANVISA"
+    "Técnica impecável e precisa"
 ];
 
 export default function Home() {
@@ -75,9 +75,9 @@ export default function Home() {
           <div className="container mx-auto px-4 relative">
             <div className="flex flex-col items-center text-center">
               <div className="w-full max-w-4xl">
-                
-                <p className="mb-8 text-lg text-muted-foreground">
-                  Muito além de um estúdio, a Led's Tattoo é um ícone da tatuagem na América Latina. Fundada por Sérgio Leds em 1982, une arte, segurança e inovação em Moema, São Paulo. Com mais de 40 anos de tradição, o estúdio oferece criações autorais, tatuagem estética reparadora, além de remoção a laser e piercing profissional com equipe especializada.
+                <p className="mb-8 text-lg text-muted-foreground space-y-4">
+                  <span>Arte na pele com identidade e propósito.</span><br/>
+                  <span>Com anos de experiência no estilo Blackwork e Fine Line, transformo ideias em tatuagens que carregam força, atitude e sofisticação. Minha inspiração vem da rua, da autenticidade e da expressão individual, sempre com um toque de elegância e técnica impecável. Cada traço é pensado para marcar histórias únicas e eternizar momentos em arte. Se você busca estilo, originalidade e uma tatuagem feita com precisão, está no lugar certo.</span>
                 </p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8 max-w-2xl mx-auto">
                     {differentiators.map((text, index) => (
