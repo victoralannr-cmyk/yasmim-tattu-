@@ -13,6 +13,12 @@
       "imageHint": "woman portrait"
     },
     {
+      "id": "about-artist-photo-2",
+      "description": "Artist working on a tattoo.",
+      "imageUrl": "https://i.postimg.cc/3xSNYkSC/Captura-de-tela-2025-09-30-094339.png",
+      "imageHint": "tattoo artist working"
+    },
+    {
       "id": "background-about-us",
       "description": "A painting of a fallen angel against a dark, reddish, cloudy background.",
       "imageUrl": "https://storage.googleapis.com/stabl-media/67b7f14b-5777-4a00-ad06-e7e008c352a1.jpeg",

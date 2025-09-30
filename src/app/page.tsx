@@ -11,7 +11,7 @@ import { cn } from '@/lib/utils';
 import { CustomButton } from '@/components/ui/custom-button';
 import BlurText from '@/components/ui/blur-text';
 
-const aboutImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo');
+const aboutArtistImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo-2');
 const aboutBgImage = placeholderImages.placeholderImages.find(p => p.id === 'background-about-us');
 const blackworkImage = placeholderImages.placeholderImages.find(p => p.id === 'service-blackwork');
 const finelineImage = placeholderImages.placeholderImages.find(p => p.id === 'service-fineline');
@@ -73,17 +73,28 @@ export default function Home() {
           )}
           <div className="absolute inset-0 bg-black/70"></div>
           <div className="container mx-auto px-4 relative">
-            <div className="flex flex-col items-center text-center">
-              <div className="w-full max-w-4xl">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div className="relative aspect-square max-w-md mx-auto md:max-w-none w-full rounded-lg overflow-hidden shadow-2xl">
+                 {aboutArtistImage && (
+                    <Image
+                      src={aboutArtistImage.imageUrl}
+                      alt={aboutArtistImage.description}
+                      fill
+                      className="object-cover"
+                      data-ai-hint={aboutArtistImage.imageHint}
+                    />
+                  )}
+              </div>
+              <div className="text-center md:text-left">
                  <BlurText
                     text="Conheça Meu Trabalho"
-                    className="text-4xl md:text-5xl font-headline text-primary mb-8 justify-center"
+                    className="text-4xl md:text-5xl font-headline text-primary mb-8 justify-center md:justify-start"
                  />
                 <p className="mb-8 text-lg text-muted-foreground space-y-4">
                   <span>Arte na pele com identidade e propósito.</span><br/>
                   <span>Com anos de experiência no estilo Blackwork e Fine Line, transformo ideias em tatuagens que carregam força, atitude e sofisticação. Minha inspiração vem da rua, da autenticidade e da expressão individual, sempre com um toque de elegância e técnica impecável. Cada traço é pensado para marcar histórias únicas e eternizar momentos em arte. Se você busca estilo, originalidade e uma tatuagem feita com precisão, está no lugar certo.</span>
                 </p>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8 max-w-2xl mx-auto">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8 max-w-2xl mx-auto md:mx-0">
                     {differentiators.map((text, index) => (
                         <li key={index} className="flex items-center justify-center sm:justify-start">
                             <CircleCheckBig className="h-5 w-5 text-primary mr-3 flex-shrink-0" />
@@ -175,3 +186,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
