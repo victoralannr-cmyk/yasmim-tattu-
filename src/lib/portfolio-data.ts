@@ -20,10 +20,10 @@ const getImage = (id: string) => {
 
 export const portfolioImages: Tattoo[] = [
   { 
-    id: '1', style: 'realismo', 
-    src: getImage('portfolio-1').imageUrl, 
-    alt: 'Tatuagem realista de um leão', 
-    aiHint: 'lion tattoo',
+    id: '1', style: 'old school', 
+    src: 'https://i.postimg.cc/yY8G83tq/Captura-de-tela-2025-09-30-133207.png', 
+    alt: 'Tatuagem old school', 
+    aiHint: 'old school tattoo',
     width: 800, height: 800
   },
   { 
