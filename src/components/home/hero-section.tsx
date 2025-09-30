@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 import { Sprout } from 'lucide-react';
 import { CustomButton } from '@/components/ui/custom-button';
 import SynthwaveAnimation from '../layout/synthwave-animation';
-import FuzzyText from '../ui/fuzzy-text';
+import TextTrail from '../ui/text-trail';
 
 export default function HeroSection() {
   return (
@@ -25,19 +25,21 @@ export default function HeroSection() {
           <Sprout className="h-10 w-10 text-primary" />
         </div>
         <div className={cn(
-          "text-6xl md:text-8xl lg:text-9xl font-black tracking-tight",
+          "font-black tracking-tight w-full h-64",
           "font-headline"
         )}>
-           <FuzzyText
-              fontSize="clamp(4rem, 10vw, 8rem)"
-              fontWeight={900}
-              fontFamily="Unbounded, sans-serif"
-              color="hsl(var(--foreground))"
-              baseIntensity={0.1}
-              hoverIntensity={0.2}
-            >
-              Yasmim Tattu
-            </FuzzyText>
+           <TextTrail
+              text="Yasmim Tattu"
+              fontFamily="Unbounded"
+              fontWeight="900"
+              noiseFactor={1}
+              noiseScale={0.0005}
+              rgbPersistFactor={0.98}
+              alphaPersistFactor={0.95}
+              animateColor={false}
+              textColor="#D4AF37"
+              backgroundColor={0x141414}
+            />
         </div>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
           Arte na pele, história na alma.
