@@ -73,19 +73,21 @@ export default function Home() {
           )}
           <div className="absolute inset-0 bg-black/70"></div>
           <div className="container mx-auto px-4 relative">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
-              <div className="relative aspect-square max-w-md mx-auto md:max-w-none w-full rounded-lg overflow-hidden shadow-2xl">
-                 {aboutArtistImage && (
-                    <Image
-                      src={aboutArtistImage.imageUrl}
-                      alt={aboutArtistImage.description}
-                      fill
-                      className="object-cover"
-                      data-ai-hint={aboutArtistImage.imageHint}
-                    />
-                  )}
+            <div className="flex flex-col md:flex-row gap-12 items-center">
+              <div className="md:w-1/2">
+                <div className="relative aspect-square max-w-md mx-auto md:max-w-none w-full rounded-lg overflow-hidden shadow-2xl">
+                   {aboutArtistImage && (
+                      <Image
+                        src={aboutArtistImage.imageUrl}
+                        alt={aboutArtistImage.description}
+                        fill
+                        className="object-cover"
+                        data-ai-hint={aboutArtistImage.imageHint}
+                      />
+                    )}
+                </div>
               </div>
-              <div className="text-center md:text-left">
+              <div className="md:w-1/2 text-center md:text-left">
                  <BlurText
                     text="Conheça Meu Trabalho"
                     className="text-4xl md:text-5xl font-headline text-primary mb-8 justify-center md:justify-start"
