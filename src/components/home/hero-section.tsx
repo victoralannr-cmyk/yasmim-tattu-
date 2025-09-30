@@ -25,7 +25,7 @@ export default function HeroSection() {
           <Sprout className="h-10 w-10 text-primary" />
         </div>
         <div className={cn(
-          "w-full h-64",
+          "w-full h-48",
         )}>
            <TextPressure text="Yasmim Tattu" fontFamily="Unbounded" />
         </div>
