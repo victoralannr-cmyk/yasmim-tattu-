@@ -51,7 +51,7 @@
     {
       "id": "portfolio-1",
       "description": "Realistic lion tattoo on a forearm.",
-      "imageUrl": "https://images.unsplash.com/photo-1714787283988-2aaae0d9894f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaW9uJTIwdGF0dG9vfGVufDB8fHx8MTc1ODk0MDg0MHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1714787283988-2aaae0d9894f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaW9uJTIwdGF0dG9vfGVufDB8fHx8MTc1ODk0MDg0MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "lion tattoo"
     },
     {
@@ -62,20 +62,20 @@
     },
     {
       "id": "portfolio-3",
-      "description": "Old school style eagle tattoo with bold colors.",
-      "imageUrl": "https://images.unsplash.com/photo-1598672739753-cc2d9fec9ad3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlYWdsZSUyMHRhdHRvb3xlbnwwfHx8fDE3NTg5NDA4NDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "eagle tattoo"
+      "description": "Old school tattoo.",
+      "imageUrl": "https://i.postimg.cc/yY8G83tq/Captura-de-tela-2025-09-30-133207.png",
+      "imageHint": "old school"
     },
     {
       "id": "portfolio-4",
       "description": "Fine line floral tattoo on a shoulder blade.",
-      "imageUrl": "https://images.unsplash.com/photo-1581633802787-cc72e4ec8b32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmbG93ZXIlMjB0YXR0b298ZW58MHx8fHwxNzU5MDAyODQ0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1581633802787-cc72e4ec8b32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmbG93ZXIlMjB0YXR0b298ZW58MHx8fHwxNzU5MDAyODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "flower tattoo"
     },
     {
       "id": "portfolio-5",
       "description": "Intricate mandala tattoo on a back.",
-      "imageUrl": "https://images.unsplash.com/photo-1593105293561-a4f83b74b4e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuZGFsYSUyMHRhdHRvb3xlbnwwfHx8fDE3NTg5MTEzNTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593105293561-a4f83b74b4e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuZGFsYSUyMHRhdHRvb3xlbnwwfHx8fDE3NTg5MTEzNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mandala tattoo"
     },
     {
@@ -87,19 +87,19 @@
     {
       "id": "portfolio-7",
       "description": "Realistic portrait tattoo.",
-      "imageUrl": "https://images.unsplash.com/photo-1713160624528-d6eb8e3318f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwb3J0cmFpdCUyMHRhdHRvb3xlbnwwfHx8fDE3NTg5MzY2MTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1713160624528-d6eb8e3318f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwb3J0cmFpdCUyMHRhdHRvb3xlbnwwfHx8fDE3NTg5MzY2MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "portrait tattoo"
     },
     {
       "id": "portfolio-8",
       "description": "Minimalist single line tattoo.",
-      "imageUrl": "https://images.unsplash.com/photo-1736628495264-2728d5582aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsaW5lJTIwdGF0dG9vfGVufDB8fHx8MTc1OTAwMjg0NHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1736628495264-2728d5582aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsaW5lJTIwdGF0dG9vfGVufDB8fHx8MTc1OTAwMjg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "line tattoo"
     },
     {
       "id": "portfolio-9",
       "description": "Watercolor style hummingbird tattoo.",
-      "imageUrl": "https://images.unsplash.com/photo-1571848813975-adc7494ddacf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiaXJkJTIwdGF0dG9vfGVufDB8fHx8MTc1OTAwMjg0NHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1571848813975-adc7494ddacf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiaXJkJTIwdGF0dG9vfGVufDB8fHx8MTc1OTAwMjg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bird tattoo"
     }
   ]

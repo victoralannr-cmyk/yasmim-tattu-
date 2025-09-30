@@ -36,8 +36,8 @@ export const portfolioImages: Tattoo[] = [
   { 
     id: '3', style: 'old school', 
     src: getImage('portfolio-3').imageUrl, 
-    alt: 'Tatuagem old school de uma águia', 
-    aiHint: 'eagle tattoo',
+    alt: 'Tatuagem old school', 
+    aiHint: 'old school',
     width: 800, height: 800
   },
   { 
