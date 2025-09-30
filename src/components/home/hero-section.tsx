@@ -12,7 +12,7 @@ import Image from 'next/image';
 export default function HeroSection() {
   return (
     <section
-      className="relative h-[calc(100vh-56px)] w-full flex items-center justify-start text-left overflow-hidden"
+      className="relative h-[calc(100vh-56px)] w-full flex items-center justify-center text-center overflow-hidden"
     >
       <div className="absolute inset-0 z-0 opacity-40">
         <SynthwaveAnimation />
@@ -21,7 +21,7 @@ export default function HeroSection() {
 
 
       {/* Content */}
-      <div className="relative z-20 flex flex-col items-start p-4 md:p-8 lg:p-12">
+      <div className="relative z-20 flex flex-col items-center p-4 md:p-8 lg:p-12 mx-auto">
          <div className={cn(
           "w-full h-auto",
         )}>
