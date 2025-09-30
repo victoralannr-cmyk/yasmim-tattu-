@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 import { Sprout } from 'lucide-react';
 import { CustomButton } from '@/components/ui/custom-button';
 import SynthwaveAnimation from '../layout/synthwave-animation';
-import TextPressure from '../ui/text-pressure';
+import RotatingText from '../ui/rotating-text';
 
 export default function HeroSection() {
   return (
@@ -24,7 +24,13 @@ export default function HeroSection() {
         <div className={cn(
           "w-full h-64",
         )}>
-           <TextPressure text="Yasmim Tattu" fontFamily="Unbounded" />
+           <RotatingText
+            texts={['Yasmim Tattu']}
+            mainClassName="text-6xl md:text-8xl font-headline uppercase"
+            loop={false}
+            auto={false}
+            staggerDuration={0.05}
+           />
         </div>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
           Arte na pele, história na alma.
