@@ -31,7 +31,7 @@ export const portfolioImages: Tattoo[] = [
     src: 'https://i.postimg.cc/pV6Tszfb/Captura-de-tela-2025-09-30-133154.png', 
     alt: 'Tatuagem de braço', 
     aiHint: 'arm tattoo',
-    width: 800, height: 800
+    width: 800, height: 1200
   },
   { 
     id: '3', style: 'old school', 
@@ -45,14 +45,14 @@ export const portfolioImages: Tattoo[] = [
     src: 'https://i.postimg.cc/5y6r96Nr/Captura-de-tela-2025-09-30-133224.png', 
     alt: 'Tatuagem estilo aquarela', 
     aiHint: 'watercolor tattoo',
-    width: 800, height: 800
+    width: 800, height: 1200
   },
   { 
     id: '5', style: 'mandala', 
     src: getImage('portfolio-5').imageUrl, 
     alt: 'Tatuagem de mandala intrincada', 
     aiHint: 'mandala tattoo',
-    width: 800, height: 800
+    width: 800, height: 1000
   },
   { 
     id: '6', style: 'old school', 
@@ -66,7 +66,7 @@ export const portfolioImages: Tattoo[] = [
     src: getImage('portfolio-7').imageUrl, 
     alt: 'Tatuagem de retrato realista', 
     aiHint: 'portrait tattoo',
-    width: 800, height: 800
+    width: 800, height: 1200
   },
   { 
     id: '8', style: 'minimalista', 
@@ -80,6 +80,6 @@ export const portfolioImages: Tattoo[] = [
     src: 'https://i.postimg.cc/5y6r96Nr/Captura-de-tela-2025-09-30-133224.png', 
     alt: 'Tatuagem estilo aquarela', 
     aiHint: 'watercolor tattoo',
-    width: 800, height: 800
+    width: 800, height: 1000
   },
 ];

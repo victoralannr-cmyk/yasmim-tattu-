@@ -130,17 +130,18 @@ const MasonryPortfolio = ({
 
   const grid = useMemo(() => {
     if (!width) return [];
-
+    
+    const gap = 16;
     const colHeights = new Array(columns).fill(0);
-    const columnWidth = width / columns;
+    const columnWidth = (width - (columns - 1) * gap) / columns;
 
     return items.map(child => {
       const col = colHeights.indexOf(Math.min(...colHeights));
-      const x = columnWidth * col;
-      const height = child.height / 2; // Assuming height needs adjustment
+      const x = columnWidth * col + col * gap;
+      const height = (child.height / child.width) * columnWidth; // Maintain aspect ratio
       const y = colHeights[col];
 
-      colHeights[col] += height;
+      colHeights[col] += height + gap;
 
       return { ...child, x, y, w: columnWidth, h: height };
     });
