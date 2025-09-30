@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { CheckCircle, Gem, Paintbrush, WandSparkles, Star } from 'lucide-react';
+import { CircleCheckBig, Gem, Paintbrush, WandSparkles, Star } from 'lucide-react';
 import { portfolioImages } from '@/lib/portfolio-data';
 import placeholderImages from '@/lib/placeholder-images.json';
 import HeroSection from '@/components/home/hero-section';
@@ -83,7 +83,7 @@ export default function Home() {
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8 max-w-2xl mx-auto">
                     {differentiators.map((text, index) => (
                         <li key={index} className="flex items-center justify-center sm:justify-start">
-                            <CheckCircle className="h-5 w-5 text-primary mr-3 flex-shrink-0" />
+                            <CircleCheckBig className="h-5 w-5 text-primary mr-3 flex-shrink-0" />
                             <span className="text-muted-foreground">{text}</span>
                         </li>
                     ))}
