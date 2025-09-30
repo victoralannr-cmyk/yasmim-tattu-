@@ -7,6 +7,7 @@ import { Sprout } from 'lucide-react';
 import { CustomButton } from '@/components/ui/custom-button';
 import SynthwaveAnimation from '../layout/synthwave-animation';
 import TextPressure from '../ui/text-pressure';
+import Image from 'next/image';
 
 export default function HeroSection() {
   return (
@@ -22,14 +23,15 @@ export default function HeroSection() {
       {/* Content */}
       <div className="relative z-20 flex flex-col items-start p-4 md:p-8 lg:p-12 container mx-auto">
          <div className={cn(
-          "w-full h-64",
+          "w-full h-auto",
         )}>
-          <TextPressure
-            text="Yasmim"
-            fontFamily="Unbounded"
-            weight
-            width
-            italic={false}
+          <Image
+            src="https://i.postimg.cc/MKh3z38N/a5dbab3b-66e3-46b3-adf1-503272e01ceb.png"
+            alt="Yasmim Tattu Logo"
+            width={500}
+            height={150}
+            priority
+            className="max-w-full h-auto"
           />
         </div>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
