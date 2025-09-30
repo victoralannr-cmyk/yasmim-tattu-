@@ -3,11 +3,18 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 
 import './masonry-portfolio.css';
+import MasonryItem from './masonry-item';
 
 const useMedia = (queries: string[], values: number[], defaultValue: number) => {
   const [value, setValue] = useState(defaultValue);
 
   useEffect(() => {
+    // Check for matchMedia existence
+    if (typeof window.matchMedia !== 'function') {
+      setValue(defaultValue);
+      return;
+    }
+
     const get = () => values[queries.findIndex(q => matchMedia(q).matches)] ?? defaultValue;
     
     const handler = () => setValue(get());
@@ -15,8 +22,10 @@ const useMedia = (queries: string[], values: number[], defaultValue: number) => 
     // Set initial value
     handler();
 
-    queries.forEach(q => matchMedia(q).addEventListener('change', handler));
-    return () => queries.forEach(q => matchMedia(q).removeEventListener('change', handler));
+    const mediaQueryLists = queries.map(q => window.matchMedia(q));
+    mediaQueryLists.forEach(mql => mql.addEventListener('change', handler));
+    
+    return () => mediaQueryLists.forEach(mql => mql.removeEventListener('change', handler));
   }, [queries, values, defaultValue]);
 
   return value;
@@ -39,20 +48,7 @@ const useMeasure = () => {
   return [ref, size] as const;
 };
 
-const preloadImages = async (urls: string[]) => {
-  await Promise.all(
-    urls.map(
-      src =>
-        new Promise(resolve => {
-          const img = new Image();
-          img.src = src;
-          img.onload = img.onerror = () => resolve(img);
-        })
-    )
-  );
-};
-
-type MasonryItem = {
+type MasonryItemType = {
     id: string;
     img: string;
     width: number;
@@ -71,7 +67,7 @@ const MasonryPortfolio = ({
   blurToFocus = true,
   colorShiftOnHover = false
 }: {
-    items: MasonryItem[],
+    items: MasonryItemType[],
     ease?: string,
     duration?: number,
     stagger?: number,
@@ -88,7 +84,6 @@ const MasonryPortfolio = ({
   );
 
   const [containerRef, { width }] = useMeasure();
-  const [imagesReady, setImagesReady] = useState(false);
   
   const getInitialPosition = (item: any) => {
     const containerRect = containerRef.current?.getBoundingClientRect();
@@ -120,10 +115,6 @@ const MasonryPortfolio = ({
     }
   };
 
-  useEffect(() => {
-    preloadImages(items.map(i => i.img)).then(() => setImagesReady(true));
-  }, [items]);
-
   const { gridItems, containerHeight } = useMemo(() => {
     if (!width || items.length === 0) return { gridItems: [], containerHeight: 0 };
     
@@ -153,8 +144,6 @@ const MasonryPortfolio = ({
   const hasMounted = useRef(false);
 
   useLayoutEffect(() => {
-    if (!imagesReady) return;
-
     gridItems.forEach((item, index) => {
       const selector = `[data-key="${item.id}"]`;
       const animationProps = {
@@ -195,7 +184,7 @@ const MasonryPortfolio = ({
 
     hasMounted.current = true;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [gridItems, imagesReady, stagger, animateFrom, blurToFocus, duration, ease]);
+  }, [gridItems, stagger, animateFrom, blurToFocus, duration, ease]);
 
   const handleMouseEnter = (e: React.MouseEvent, item: any) => {
     const selector = `[data-key="${item.id}"]`;
@@ -254,23 +243,8 @@ const MasonryPortfolio = ({
             onMouseEnter={e => handleMouseEnter(e, item)}
             onMouseLeave={e => handleMouseLeave(e, item)}
           >
-            <div className="item-img" style={{ backgroundImage: `url(${item.img})` }}>
-              {colorShiftOnHover && (
-                <div
-                  className="color-overlay"
-                  style={{
-                    position: 'absolute',
-                    top: 0,
-                    left: 0,
-                    width: '100%',
-                    height: '100%',
-                    background: 'linear-gradient(45deg, rgba(255,0,150,0.5), rgba(0,150,255,0.5))',
-                    opacity: 0,
-                    pointerEvents: 'none',
-                    borderRadius: '8px'
-                  }}
-                />
-              )}
+             <div className="item-content">
+                <MasonryItem src={item.img} />
             </div>
           </div>
         );
