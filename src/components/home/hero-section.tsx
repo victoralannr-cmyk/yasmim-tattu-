@@ -21,7 +21,7 @@ export default function HeroSection() {
 
 
       {/* Content */}
-      <div className="relative z-20 flex flex-col items-start p-4 md:p-8 lg:p-12 container mx-auto">
+      <div className="relative z-20 flex flex-col items-start p-4 md:p-8 lg:p-12">
          <div className={cn(
           "w-full h-auto",
         )}>
