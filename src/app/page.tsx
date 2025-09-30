@@ -50,7 +50,7 @@ const differentiators = [
     "Criações com identidade e propósito",
     "Design exclusivo e original",
     "Ambiente seguro e acolhedor",
-    "Técnica impecável e precisa"
+    "5 Anos de experiência"
 ];
 
 export default function Home() {
