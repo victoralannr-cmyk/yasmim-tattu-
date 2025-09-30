@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 import { Sprout } from 'lucide-react';
 import { CustomButton } from '@/components/ui/custom-button';
 import SynthwaveAnimation from '../layout/synthwave-animation';
-import HeroLogo from './hero-logo';
+import TextPressure from '../ui/text-pressure';
 
 export default function HeroSection() {
   return (
@@ -27,7 +27,7 @@ export default function HeroSection() {
         <div className={cn(
           "w-full h-64",
         )}>
-           <HeroLogo />
+           <TextPressure text="Yasmim Tattu" fontFamily="Unbounded" />
         </div>
         <p className="mt-4 text-lg md:text-xl max-w-2xl text-muted-foreground animate-fade-in-up delay-300">
           Arte na pele, história na alma.
