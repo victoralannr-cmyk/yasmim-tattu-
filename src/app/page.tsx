@@ -73,9 +73,8 @@ export default function Home() {
           )}
           <div className="absolute inset-0 bg-black/70"></div>
           <div className="container mx-auto px-4 relative">
-            <div className="flex flex-col md:flex-row gap-12 items-center">
-              <div className="md:w-1/2">
-                <div className="relative h-[600px] max-w-md mx-auto md:max-w-none w-full rounded-lg overflow-hidden shadow-2xl">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+               <div className="relative h-[600px] max-w-md mx-auto md:max-w-none w-full rounded-lg overflow-hidden shadow-2xl">
                    {aboutArtistImage && (
                       <Image
                         src={aboutArtistImage.imageUrl}
@@ -86,8 +85,7 @@ export default function Home() {
                       />
                     )}
                 </div>
-              </div>
-              <div className="md:w-1/2 text-center md:text-left">
+              <div className="text-center md:text-left">
                  <BlurText
                     text="Conheça Meu Trabalho"
                     className="text-4xl md:text-5xl font-headline text-primary mb-8 justify-center md:justify-start"
@@ -123,7 +121,7 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {services.map((service, index) => (
               <Card key={index} className="bg-card border-border/60 text-center flex flex-col group overflow-hidden rounded-lg shadow-lg hover:shadow-primary/20 transition-all duration-300">
-                <CardHeader className="p-0 relative h-48 w-full">
+                <CardHeader className="p-0 relative h-64 w-full">
                   {service.icon}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
                 </CardHeader>
@@ -188,5 +186,7 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
