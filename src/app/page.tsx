@@ -65,13 +65,6 @@ export default function Home() {
     </svg>
   );
 
-  const masonryItems = portfolioImages.map(tattoo => ({
-    id: tattoo.id,
-    img: tattoo.src,
-    height: tattoo.height,
-    url: `/portfolio#${tattoo.id}`
-  }));
-
   return (
     <div className="flex flex-col">
       <HeroSection />
@@ -167,7 +160,25 @@ export default function Home() {
               text="Portfólio em Destaque"
               className="text-4xl md:text-5xl font-headline text-primary mb-12 justify-center"
             />
-          <MasonryPortfolio items={masonryItems} />
+          <div className="relative w-full overflow-hidden group">
+            <div className="flex animate-marquee group-hover:pause">
+              {[...featuredPortfolio, ...featuredPortfolio].map((tattoo, index) => (
+                <Link href={`/portfolio#${tattoo.id}`} key={index} className="flex-shrink-0 mx-4">
+                  <Card className="w-80 h-96 overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300">
+                    <div className="relative w-full h-full">
+                       <Image
+                        src={tattoo.src}
+                        alt={tattoo.alt}
+                        fill
+                        className="object-cover"
+                        data-ai-hint={tattoo.aiHint}
+                      />
+                    </div>
+                  </Card>
+                </Link>
+              ))}
+            </div>
+          </div>
           <div className="text-center mt-16">
              <Link href="/portfolio" className="mb-4 inline-block">
                 <Button variant="outline" size="lg">
@@ -191,3 +202,4 @@ export default function Home() {
     </div>
   );
 }
+    
