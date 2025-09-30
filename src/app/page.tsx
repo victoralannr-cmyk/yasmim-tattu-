@@ -56,7 +56,13 @@ const differentiators = [
 ];
 
 export default function Home() {
-  const featuredPortfolio = portfolioImages.slice(0, 6);
+  const featuredPortfolio = portfolioImages.slice(0, 9).map(tattoo => ({
+    id: tattoo.id,
+    img: tattoo.src,
+    width: tattoo.width,
+    height: tattoo.height,
+    url: `/portfolio#${tattoo.id}`
+  }));
   
   const WhatsAppIcon = () => (
     <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 mr-2 fill-current">
@@ -160,25 +166,7 @@ export default function Home() {
               text="Portfólio em Destaque"
               className="text-4xl md:text-5xl font-headline text-primary mb-12 justify-center"
             />
-          <div className="relative w-full overflow-hidden group">
-            <div className="flex animate-marquee group-hover:pause">
-              {[...featuredPortfolio, ...featuredPortfolio].map((tattoo, index) => (
-                <Link href={`/portfolio#${tattoo.id}`} key={index} className="flex-shrink-0 mx-4">
-                  <Card className="w-80 h-96 overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300">
-                    <div className="relative w-full h-full">
-                       <Image
-                        src={tattoo.src}
-                        alt={tattoo.alt}
-                        fill
-                        className="object-cover"
-                        data-ai-hint={tattoo.aiHint}
-                      />
-                    </div>
-                  </Card>
-                </Link>
-              ))}
-            </div>
-          </div>
+          <MasonryPortfolio items={featuredPortfolio} />
           <div className="text-center mt-16">
              <Link href="/portfolio" className="mb-4 inline-block">
                 <Button variant="outline" size="lg">
@@ -202,4 +190,3 @@ export default function Home() {
     </div>
   );
 }
-    
