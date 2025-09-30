@@ -115,7 +115,7 @@ export default function Home() {
           <div className="mb-12">
               <p className="flex items-center justify-center text-lg text-primary font-semibold tracking-wider">
                   <Star className="h-4 w-4 mr-2" />
-                  Yasmin Macedo – 5 anos de experiência
+                  Estúdio Yasmim Macedo
                   <Star className="h-4 w-4 ml-2" />
               </p>
               <p className="text-muted-foreground mt-2">Blackwork & Fine Line • Atendimento com horário marcado • Crateús</p>
