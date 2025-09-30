@@ -42,9 +42,9 @@ export const portfolioImages: Tattoo[] = [
   },
   { 
     id: '4', style: 'fine line', 
-    src: getImage('portfolio-4').imageUrl, 
-    alt: 'Tatuagem de flor em fine line', 
-    aiHint: 'flower tattoo',
+    src: 'https://i.postimg.cc/5y6r96Nr/Captura-de-tela-2025-09-30-133224.png', 
+    alt: 'Tatuagem estilo aquarela', 
+    aiHint: 'watercolor tattoo',
     width: 800, height: 800
   },
   { 
