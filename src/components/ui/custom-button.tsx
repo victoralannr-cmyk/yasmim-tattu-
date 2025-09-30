@@ -5,14 +5,17 @@ import { cn } from '@/lib/utils';
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   asChild?: boolean;
+  variant?: 'default' | 'uiverse';
 }
 
 const CustomButton = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, asChild = false, children, ...props }, ref) => {
+  ({ className, asChild = false, children, variant = 'default', ...props }, ref) => {
     const Comp = asChild ? Slot : 'button';
 
+    const baseClassName = variant === 'uiverse' ? 'uiverse-button' : 'custom-button';
+
     return (
-      <Comp className={cn('custom-button', className)} ref={ref} {...props}>
+      <Comp className={cn(baseClassName, className)} ref={ref} {...props}>
         {children}
       </Comp>
     );

@@ -36,7 +36,7 @@ export default function HeroSection() {
           Arte na pele, história na alma.
         </p>
         <Link href="/agendamento" className='mt-8 animate-fade-in-up delay-500'>
-          <CustomButton>
+          <CustomButton variant="uiverse">
             Agendar Sessão
           </CustomButton>
         </Link>
