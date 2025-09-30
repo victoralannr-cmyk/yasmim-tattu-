@@ -29,8 +29,8 @@ export const portfolioImages: Tattoo[] = [
   { 
     id: '2', style: 'minimalista', 
     src: getImage('portfolio-2').imageUrl, 
-    alt: 'Tatuagem minimalista de uma onda', 
-    aiHint: 'wave tattoo',
+    alt: 'Tatuagem de braço', 
+    aiHint: 'arm tattoo',
     width: 800, height: 800
   },
   { 
