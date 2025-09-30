@@ -44,7 +44,7 @@ export default function HeroLogo() {
     async function processImage() {
       try {
         setIsLoading(true);
-        const blob = await textToImageBlob('Yasmim Tattu', '900 128px Unbounded', 'black');
+        const blob = await textToImageBlob('Yasmim Tattu', '900 160px Unbounded', 'black');
         if (!blob) throw new Error('Failed to create blob from text');
 
         const { imageData: parsedImageData } = await parseLogoImage(blob);
