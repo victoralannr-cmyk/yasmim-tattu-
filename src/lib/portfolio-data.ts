@@ -28,14 +28,14 @@ export const portfolioImages: Tattoo[] = [
   },
   { 
     id: '2', style: 'minimalista', 
-    src: getImage('portfolio-2').imageUrl, 
+    src: 'https://i.postimg.cc/pV6Tszfb/Captura-de-tela-2025-09-30-133154.png', 
     alt: 'Tatuagem de braço', 
     aiHint: 'arm tattoo',
     width: 800, height: 800
   },
   { 
     id: '3', style: 'old school', 
-    src: getImage('portfolio-3').imageUrl, 
+    src: 'https://i.postimg.cc/yY8G83tq/Captura-de-tela-2025-09-30-133207.png', 
     alt: 'Tatuagem old school', 
     aiHint: 'old school',
     width: 800, height: 800
@@ -77,9 +77,9 @@ export const portfolioImages: Tattoo[] = [
   },
   { 
     id: '9', style: 'aquarela', 
-    src: getImage('portfolio-9').imageUrl, 
-    alt: 'Tatuagem estilo aquarela de um beija-flor', 
-    aiHint: 'bird tattoo',
+    src: 'https://i.postimg.cc/5y6r96Nr/Captura-de-tela-2025-09-30-133224.png', 
+    alt: 'Tatuagem estilo aquarela', 
+    aiHint: 'watercolor tattoo',
     width: 800, height: 800
   },
 ];
