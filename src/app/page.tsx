@@ -109,8 +109,8 @@ export default function Home() {
 
       {/* Services Section */}
       <section className="py-16 md:py-24 bg-background">
-        <div className="container mx-auto px-4 text-center">
-          <div className="mb-12">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
               <p className="flex items-center justify-center text-lg text-primary font-semibold tracking-wider">
                   <Star className="h-4 w-4 mr-2" />
                   Estúdio Yasmim Macedo
@@ -118,22 +118,28 @@ export default function Home() {
               </p>
               <p className="text-muted-foreground mt-2">Blackwork & Fine Line • Atendimento com horário marcado • Crateús</p>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {services.map((service, index) => (
-              <Card key={index} className="bg-card border-border/60 text-center flex flex-col group overflow-hidden rounded-lg shadow-lg hover:shadow-primary/20 transition-all duration-300">
-                <CardHeader className="p-0 relative h-64 w-full">
-                  {service.icon}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-                </CardHeader>
-                <CardContent className="p-6 flex flex-col flex-grow items-center justify-center">
-                  <CardTitle className="text-2xl font-headline text-foreground mb-3">{service.title}</CardTitle>
-                  <p className="text-muted-foreground flex-grow">{service.description}</p>
-                   <Button asChild className="mt-6 bg-primary hover:bg-primary/90 text-primary-foreground font-bold rounded-full px-8">
-                      <Link href={service.link}>Agende sua sessão</Link>
-                  </Button>
-                </CardContent>
-              </Card>
-            ))}
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="text-center md:text-left">
+              {/* Espaço para descrição */}
+              <h2 className="text-3xl font-headline text-primary mb-4">Nossos Serviços</h2>
+                <p className="text-muted-foreground mb-4">
+                  Aqui você pode adicionar uma descrição sobre seus serviços. Fale sobre seus estilos, o processo de criação e o que os clientes podem esperar ao agendar uma sessão com você.
+                </p>
+                 <Button asChild className="mt-6 bg-primary hover:bg-primary/90 text-primary-foreground font-bold rounded-full px-8">
+                    <Link href="/agendamento">Agende sua sessão</Link>
+                </Button>
+            </div>
+            <div className="relative h-96 w-full rounded-lg overflow-hidden shadow-2xl">
+              {blackworkImage && (
+                <Image
+                  src={blackworkImage.imageUrl}
+                  alt={blackworkImage.description}
+                  fill
+                  className="object-cover"
+                  data-ai-hint={blackworkImage.imageHint}
+                />
+              )}
+            </div>
           </div>
         </div>
       </section>
@@ -186,7 +192,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
-
-    
