@@ -75,7 +75,7 @@ export default function Home() {
           <div className="container mx-auto px-4 relative">
             <div className="flex flex-col md:flex-row gap-12 items-center">
               <div className="md:w-1/2">
-                <div className="relative aspect-square max-w-md mx-auto md:max-w-none w-full rounded-lg overflow-hidden shadow-2xl">
+                <div className="relative h-[600px] max-w-md mx-auto md:max-w-none w-full rounded-lg overflow-hidden shadow-2xl">
                    {aboutArtistImage && (
                       <Image
                         src={aboutArtistImage.imageUrl}
