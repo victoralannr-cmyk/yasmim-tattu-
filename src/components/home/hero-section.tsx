@@ -29,7 +29,7 @@ export default function HeroSection() {
           "font-headline"
         )}>
            <FuzzyText
-              fontSize="clamp(4rem, 10vw, 9rem)"
+              fontSize="clamp(4rem, 10vw, 8rem)"
               fontWeight={900}
               fontFamily="Unbounded, sans-serif"
               color="hsl(var(--foreground))"
