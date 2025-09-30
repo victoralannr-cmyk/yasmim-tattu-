@@ -1,25 +1,18 @@
 'use client';
 import { useEffect, useState } from 'react';
 import MetallicPaint, { parseLogoImage } from '../ui/metallic-paint';
+import Image from 'next/image';
 
-export default function MasonryItem({ src }: { src: string }) {
+export default function MasonryItem({ src, alt, width, height }: { src: string; alt: string; width: number; height: number; }) {
   const [imageData, setImageData] = useState<ImageData | null>(null);
+  const [error, setError] = useState(false);
 
   useEffect(() => {
     const processImage = async () => {
       try {
-        const response = await fetch(src);
+        const response = await fetch(src, { mode: 'cors' });
         if (!response.ok) {
-          // Try with a proxy for CORS issues
-          const proxyUrl = `https://cors-anywhere.herokuapp.com/${src}`;
-          const proxyResponse = await fetch(proxyUrl);
-          if (!proxyResponse.ok) {
-            throw new Error(`Failed to fetch image from ${src} and proxy`);
-          }
-          const blob = await proxyResponse.blob();
-          const { imageData } = await parseLogoImage(blob);
-          setImageData(imageData);
-          return;
+           throw new Error(`Failed to fetch image from ${src}`);
         }
 
         const blob = await response.blob();
@@ -27,12 +20,16 @@ export default function MasonryItem({ src }: { src: string }) {
         setImageData(imageData);
       } catch (error) {
         console.error('Error processing image for metallic paint effect:', error);
-        // Fallback or error handling can be added here
+        setError(true);
       }
     };
 
     processImage();
   }, [src]);
+
+  if (error) {
+    return <Image src={src} alt={alt} width={width} height={height} className="w-full h-full object-cover" />;
+  }
 
   if (!imageData) {
     return (

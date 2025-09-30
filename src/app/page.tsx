@@ -61,6 +61,7 @@ export default function Home() {
     img: tattoo.src,
     width: tattoo.width,
     height: tattoo.height,
+    alt: tattoo.alt,
     url: `/portfolio#${tattoo.id}`
   }));
   
@@ -174,15 +175,19 @@ export default function Home() {
                 </Button>
               </Link>
               <div className="mt-4">
-                <Link
-                  href="https://wa.me/5511999999999" // Replace with actual WhatsApp number
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-green-600 hover:bg-green-700"
+                 <Button
+                  asChild
+                  className="bg-green-600 hover:bg-green-700 text-white"
                 >
-                  <WhatsAppIcon />
-                  entre em contato comigo
-                </Link>
+                  <Link
+                    href="https://wa.me/5511999999999" // Replace with actual WhatsApp number
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <WhatsAppIcon />
+                    entre em contato comigo
+                  </Link>
+                </Button>
               </div>
           </div>
         </div>

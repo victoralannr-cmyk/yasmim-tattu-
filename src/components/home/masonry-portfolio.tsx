@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import type { FC } from 'react';
 import { gsap } from 'gsap';
 
 import './masonry-portfolio.css';
@@ -31,7 +32,8 @@ const useMedia = (queries: string[], values: number[], defaultValue: number) => 
   return value;
 };
 
-const useMeasure = () => {
+
+const useMeasure = (): [React.RefObject<HTMLDivElement>, { width: number; height: number }] => {
   const ref = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ width: 0, height: 0 });
 
@@ -45,7 +47,7 @@ const useMeasure = () => {
     return () => ro.disconnect();
   }, []);
 
-  return [ref, size] as const;
+  return [ref, size];
 };
 
 type MasonryItemType = {
@@ -53,10 +55,23 @@ type MasonryItemType = {
     img: string;
     width: number;
     height: number;
+    alt: string;
     url: string;
 }
 
-const MasonryPortfolio = ({
+type MasonryPortfolioProps = {
+    items: MasonryItemType[];
+    ease?: string;
+    duration?: number;
+    stagger?: number;
+    animateFrom?: 'top' | 'bottom' | 'left' | 'right' | 'center' | 'random';
+    scaleOnHover?: boolean;
+    hoverScale?: number;
+    blurToFocus?: boolean;
+    colorShiftOnHover?: boolean;
+};
+
+const MasonryPortfolio: FC<MasonryPortfolioProps> = ({
   items,
   ease = 'power3.out',
   duration = 0.6,
@@ -66,20 +81,10 @@ const MasonryPortfolio = ({
   hoverScale = 1.05,
   blurToFocus = true,
   colorShiftOnHover = false
-}: {
-    items: MasonryItemType[],
-    ease?: string,
-    duration?: number,
-    stagger?: number,
-    animateFrom?: 'top' | 'bottom' | 'left' | 'right' | 'center' | 'random',
-    scaleOnHover?: boolean,
-    hoverScale?: number,
-    blurToFocus?: boolean,
-    colorShiftOnHover?: boolean
 }) => {
   const columns = useMedia(
-    ['(min-width: 1500px)', '(min-width: 1000px)', '(min-width: 600px)', '(min-width: 400px)'],
-    [5, 4, 3, 2],
+    ['(min-width: 1500px)', '(min-width: 1000px)', '(min-width: 600px)'],
+    [5, 4, 3],
     2
   );
 
@@ -89,7 +94,7 @@ const MasonryPortfolio = ({
     const containerRect = containerRef.current?.getBoundingClientRect();
     if (!containerRect) return { x: item.x, y: item.y };
 
-    let direction = animateFrom;
+    let direction: string = animateFrom;
 
     if (animateFrom === 'random') {
       const directions = ['top', 'bottom', 'left', 'right'];
@@ -244,7 +249,7 @@ const MasonryPortfolio = ({
             onMouseLeave={e => handleMouseLeave(e, item)}
           >
              <div className="item-content">
-                <MasonryItem src={item.img} />
+                <MasonryItem src={item.img} alt={item.alt} width={item.width} height={item.height}/>
             </div>
           </div>
         );
