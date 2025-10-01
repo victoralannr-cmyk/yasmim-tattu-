@@ -162,7 +162,7 @@ export default function Home() {
       <section id="portfolio" className="py-16 md:py-24 bg-card">
         <div className="container mx-auto px-4">
            <BlurText
-              text="Portfólio em Destaque"
+              text="Alguns Dos Meus Trabalhos"
               className="text-4xl md:text-5xl font-headline text-primary mb-12 justify-center"
             />
           <Carousel
