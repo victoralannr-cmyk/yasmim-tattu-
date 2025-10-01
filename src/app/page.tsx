@@ -171,8 +171,8 @@ export default function Home() {
               {featuredPortfolio.map((tattoo, index) => (
                 <CarouselItem key={index} className="basis-1/1 md:basis-1/3 lg:basis-1/3">
                   <div className="p-1">
-                    <Card className="overflow-hidden">
-                      <CardContent className="flex aspect-square items-center justify-center p-0">
+                    <Card className="overflow-hidden rounded-2xl">
+                      <CardContent className="flex aspect-[4/5] items-center justify-center p-0">
                          <Image
                           src={tattoo.src}
                           alt={tattoo.alt}
