@@ -13,7 +13,7 @@
     --popover: 0 0% 8%;
     --popover-foreground: 0 0% 90%;
 
-    --primary: 45 85% 55%; /* Gold */
+    --primary: 304 26% 51%; /* Purple from loader */
     --primary-foreground: 0 0% 10%;
 
     --secondary: 0 0% 40%;
@@ -30,7 +30,7 @@
 
     --border: 0 0% 20%;
     --input: 0 0% 20%;
-    --ring: 45 85% 55%; /* Gold */
+    --ring: 304 26% 51%; /* Purple from loader */
   }
 
   .dark {
@@ -43,7 +43,7 @@
     --popover: 0 0% 8%;
     --popover-foreground: 0 0% 90%;
 
-    --primary: 45 85% 55%; /* Gold */
+    --primary: 304 26% 51%; /* Purple from loader */
     --primary-foreground: 0 0% 10%;
 
     --secondary: 0 0% 40%;
@@ -60,7 +60,7 @@
 
     --border: 0 0% 20%;
     --input: 0 0% 20%;
-    --ring: 45 85% 55%; /* Gold */
+    --ring: 304 26% 51%; /* Purple from loader */
   }
 }
 
@@ -1139,3 +1139,5 @@
     0 0 15px hsl(var(--primary) / 0.4),
     0 0 20px hsl(var(--primary) / 0.2);
 }
+
+    
