@@ -47,7 +47,7 @@ export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
         ))}
       </div>
 
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 gap-4">
         {filteredTattoos.map((tattoo) => (
           <Card
             key={tattoo.id}
@@ -60,7 +60,7 @@ export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
                   src={tattoo.src}
                   alt={tattoo.alt}
                   fill
-                  sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 25vw"
+                  sizes="(max-width: 768px) 50vw, 50vw"
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
                   data-ai-hint={tattoo.aiHint}
                 />
