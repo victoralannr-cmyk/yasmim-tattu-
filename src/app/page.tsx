@@ -193,11 +193,6 @@ export default function Home() {
             </CarouselContent>
           </Carousel>
           <div className="text-center mt-16">
-             <Link href="/portfolio" className="mb-4 inline-block">
-                <Button variant="outline" size="lg">
-                  Ver Galeria Completa
-                </Button>
-              </Link>
               <div className="mt-4">
                  <Button
                   asChild
