@@ -1,5 +1,6 @@
-
-
+'use client';
+import { useRef } from 'react';
+import Autoplay from 'embla-carousel-autoplay';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -58,6 +59,10 @@ const differentiators = [
 export default function Home() {
   const featuredPortfolio = portfolioImages.slice(0, 9);
   
+  const plugin = useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: false, stopOnMouseEnter: true })
+  );
+
   const WhatsAppIcon = () => (
     <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 mr-2 fill-current">
       <title>WhatsApp</title>
@@ -161,15 +166,16 @@ export default function Home() {
               className="text-4xl md:text-5xl font-headline text-primary mb-12 justify-center"
             />
           <Carousel
+            plugins={[plugin.current]}
             opts={{
-              align: "start",
+              align: 'start',
               loop: true,
             }}
             className="w-full"
           >
             <CarouselContent>
               {featuredPortfolio.map((tattoo, index) => (
-                <CarouselItem key={index} className="basis-1/1 md:basis-1/3 lg:basis-1/3">
+                <CarouselItem key={index} className="basis-full md:basis-1/2 lg:basis-1/3">
                   <div className="p-1">
                     <Card className="overflow-hidden rounded-2xl">
                       <CardContent className="flex aspect-[4/5] items-center justify-center p-0">
