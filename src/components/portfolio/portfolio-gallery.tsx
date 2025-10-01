@@ -14,7 +14,10 @@ type PortfolioGalleryProps = {
 
 export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
   const [selectedImage, setSelectedImage] = useState<Tattoo | null>(null);
-  const plugin = useRef(Autoplay({ delay: 2000, stopOnInteraction: false }));
+
+  const plugin = useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: false, stopOnMouseEnter: false })
+  );
 
   return (
     <div data-grab="true">
