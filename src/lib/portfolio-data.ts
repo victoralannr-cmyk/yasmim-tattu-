@@ -20,6 +20,22 @@ const getImage = (id: string) => {
 
 export const portfolioImages: Tattoo[] = [
   { 
+    id: '1', style: 'realismo', 
+    src: 'https://i.postimg.cc/k4JjwC8F/Captura-de-tela-2025-10-01-194241.png', 
+    alt: 'Tatuagem de leão realista', 
+    aiHint: 'lion tattoo',
+    width: 1080,
+    height: 1350
+  },
+  { 
+    id: '2', style: 'realismo', 
+    src: 'https://i.postimg.cc/8CH47Y3p/Captura-de-tela-2025-10-01-194317.png', 
+    alt: 'Tatuagem no braço', 
+    aiHint: 'arm tattoo',
+    width: 1080,
+    height: 1080
+  },
+  { 
     id: '3', style: 'old school', 
     src: 'https://i.postimg.cc/yY8G83tq/Captura-de-tela-2025-09-30-133207.png',
     alt: 'Tatuagem old school', 
