@@ -2,9 +2,9 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { FC } from 'react';
 import { gsap } from 'gsap';
+import Image from 'next/image';
 
 import './masonry-portfolio.css';
-import MasonryItem from './masonry-item';
 
 const useMedia = (queries: string[], values: number[], defaultValue: number) => {
   const [value, setValue] = useState(defaultValue);
@@ -249,7 +249,7 @@ const MasonryPortfolio: FC<MasonryPortfolioProps> = ({
             onMouseLeave={e => handleMouseLeave(e, item)}
           >
              <div className="item-content">
-                <MasonryItem src={item.img} alt={item.alt} width={item.width} height={item.height}/>
+                <Image src={item.img} alt={item.alt} width={item.width} height={item.height} className="item-img" />
             </div>
           </div>
         );
