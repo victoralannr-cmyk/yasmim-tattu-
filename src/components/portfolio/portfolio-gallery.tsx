@@ -14,7 +14,7 @@ type PortfolioGalleryProps = {
 
 export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
   const [selectedImage, setSelectedImage] = useState<Tattoo | null>(null);
-  const plugin = useRef(Autoplay({ delay: 3000, stopOnInteraction: true }));
+  const plugin = useRef(Autoplay({ delay: 2000, stopOnInteraction: false }));
 
   return (
     <div data-grab="true">
@@ -25,8 +25,6 @@ export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
           loop: true,
         }}
         className="w-full"
-        onMouseEnter={plugin.current.stop}
-        onMouseLeave={plugin.current.reset}
       >
         <CarouselContent>
           {tattoos.map((tattoo) => (
