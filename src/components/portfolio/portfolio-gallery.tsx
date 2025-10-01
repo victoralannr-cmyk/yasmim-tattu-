@@ -30,7 +30,7 @@ export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
       >
         <CarouselContent>
           {tattoos.map((tattoo) => (
-            <CarouselItem key={tattoo.id} className="basis-full sm:basis-1/2 md:basis-1/3 lg:basis-1/4">
+            <CarouselItem key={tattoo.id} className="basis-full sm:basis-1/2 lg:basis-1/3">
               <Card
                 className="overflow-hidden cursor-pointer group border-2 border-transparent hover:border-primary transition-all duration-300"
                 onClick={() => setSelectedImage(tattoo)}
@@ -41,7 +41,7 @@ export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
                       src={tattoo.src}
                       alt={tattoo.alt}
                       fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-300 group-hover:scale-105"
                       data-ai-hint={tattoo.aiHint}
                     />
