@@ -17,7 +17,7 @@ export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
   const [api, setApi] = useState<CarouselApi>()
  
   const plugin = useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: false, stopOnMouseEnter: false })
+    Autoplay({ delay: 2000, stopOnInteraction: false })
   );
 
   useEffect(() => {
@@ -39,7 +39,7 @@ export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
       >
         <CarouselContent>
           {tattoos.map((tattoo) => (
-            <CarouselItem key={tattoo.id} className="basis-full md:basis-1/2 lg:basis-1/3">
+            <CarouselItem key={tattoo.id} className="basis-full md:basis-1/3 lg:basis-1/3">
               <Card
                 className="overflow-hidden cursor-pointer group border-2 border-transparent hover:border-primary transition-all duration-300"
                 onClick={() => setSelectedImage(tattoo)}
