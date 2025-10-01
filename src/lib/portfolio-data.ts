@@ -21,7 +21,7 @@ const getImage = (id: string) => {
 export const portfolioImages: Tattoo[] = [
   { 
     id: '1', style: 'old school', 
-    src: 'https://i.postimg.cc/yY8G83tq/Captura-de-tela-2025-09-30-133207.png',
+    src: 'https://i.postimg.cc/76zLsvk6/Captura-de-tela-2025-10-01-193914.png',
     alt: 'Tatuagem old school', 
     aiHint: 'old school tattoo',
     width: 1080,
@@ -29,7 +29,7 @@ export const portfolioImages: Tattoo[] = [
   },
   { 
     id: '2', style: 'minimalista', 
-    src: 'https://i.postimg.cc/pV6Tszfb/Captura-de-tela-2025-09-30-133154.png', 
+    src: 'https://i.postimg.cc/VsBfdWL8/Captura-de-tela-2025-10-01-194004.png', 
     alt: 'Tatuagem de braço', 
     aiHint: 'arm tattoo',
     width: 1080,
