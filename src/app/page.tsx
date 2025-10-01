@@ -169,7 +169,7 @@ export default function Home() {
           >
             <CarouselContent>
               {featuredPortfolio.map((tattoo, index) => (
-                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                <CarouselItem key={index} className="basis-1/1 md:basis-1/3 lg:basis-1/3">
                   <div className="p-1">
                     <Card className="overflow-hidden">
                       <CardContent className="flex aspect-square items-center justify-center p-0">
