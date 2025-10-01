@@ -18,7 +18,8 @@ const aboutArtistImage = placeholderImages.placeholderImages.find(p => p.id === 
 const aboutBgImage = placeholderImages.placeholderImages.find(p => p.id === 'background-about-us');
 const blackworkImage = placeholderImages.placeholderImages.find(p => p.id === 'service-blackwork');
 const finelineImage = placeholderImages.placeholderImages.find(p => p.id === 'service-fineline');
-const letteringImage = placeholderImages.placeholderImages.find(p => p.id === 'service-lettering');
+const letteringImage = placeholderImages.placeholderImages.find(p => p
+.id === 'service-lettering');
 const smallImage = placeholderImages.placeholderImages.find(p => p.id === 'service-small');
 
 const services = [
@@ -144,15 +145,13 @@ export default function Home() {
                 </Button>
             </div>
             <div className="relative h-96 w-full rounded-lg overflow-hidden shadow-2xl">
-              {blackworkImage && (
-                <Image
-                  src={blackworkImage.imageUrl}
-                  alt={blackworkImage.description}
-                  fill
-                  className="object-cover"
-                  data-ai-hint={blackworkImage.imageHint}
-                />
-              )}
+              <Image
+                src="https://i.postimg.cc/wjJgYXrF/3671ff604c5ebae8d86bc766811b511b.jpg"
+                alt="Mulher com tatuagens no braço"
+                fill
+                className="object-cover"
+                data-ai-hint="woman tattoo"
+              />
             </div>
           </div>
         </div>
