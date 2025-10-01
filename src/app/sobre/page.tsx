@@ -25,16 +25,18 @@ export default function SobrePage() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        <div className="relative aspect-square max-w-md mx-auto lg:max-w-none w-full rounded-lg overflow-hidden shadow-2xl">
-          {aboutImage && (
-            <Image
-              src={aboutImage.imageUrl}
-              alt={aboutImage.description}
-              fill
-              className="object-cover"
-              data-ai-hint={aboutImage.imageHint}
-            />
-          )}
+        <div className="lg:order-last">
+            <div className="relative aspect-square max-w-md mx-auto lg:max-w-none w-full rounded-lg overflow-hidden shadow-2xl">
+            {aboutImage && (
+                <Image
+                src={aboutImage.imageUrl}
+                alt={aboutImage.description}
+                fill
+                className="object-cover"
+                data-ai-hint={aboutImage.imageHint}
+                />
+            )}
+            </div>
         </div>
         <div>
           <h2 className="text-3xl font-headline text-primary mb-4">Minha Jornada</h2>
