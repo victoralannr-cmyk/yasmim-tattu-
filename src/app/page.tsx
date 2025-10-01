@@ -11,7 +11,7 @@ import HeroSection from '@/components/home/hero-section';
 import { cn } from '@/lib/utils';
 import { CustomButton } from '@/components/ui/custom-button';
 import BlurText from '@/components/ui/blur-text';
-import MasonryPortfolio from '@/components/home/masonry-portfolio';
+import { Carousel, CarouselContent, CarouselItem } from '@/components/ui/carousel';
 
 const aboutArtistImage = placeholderImages.placeholderImages.find(p => p.id === 'about-artist-photo-2');
 const aboutBgImage = placeholderImages.placeholderImages.find(p => p.id === 'background-about-us');
@@ -56,14 +56,7 @@ const differentiators = [
 ];
 
 export default function Home() {
-  const featuredPortfolio = portfolioImages.slice(0, 9).map(tattoo => ({
-    id: tattoo.id,
-    img: tattoo.src,
-    width: tattoo.width,
-    height: tattoo.height,
-    alt: tattoo.alt,
-    url: `/portfolio#${tattoo.id}`
-  }));
+  const featuredPortfolio = portfolioImages.slice(0, 9);
   
   const WhatsAppIcon = () => (
     <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 mr-2 fill-current">
@@ -167,7 +160,34 @@ export default function Home() {
               text="Portfólio em Destaque"
               className="text-4xl md:text-5xl font-headline text-primary mb-12 justify-center"
             />
-          <MasonryPortfolio items={featuredPortfolio} />
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full"
+          >
+            <CarouselContent>
+              {featuredPortfolio.map((tattoo, index) => (
+                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                  <div className="p-1">
+                    <Card className="overflow-hidden">
+                      <CardContent className="flex aspect-square items-center justify-center p-0">
+                         <Image
+                          src={tattoo.src}
+                          alt={tattoo.alt}
+                          width={tattoo.width}
+                          height={tattoo.height}
+                          className="object-cover w-full h-full"
+                          data-ai-hint={tattoo.aiHint}
+                        />
+                      </CardContent>
+                    </Card>
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+          </Carousel>
           <div className="text-center mt-16">
              <Link href="/portfolio" className="mb-4 inline-block">
                 <Button variant="outline" size="lg">
