@@ -1,74 +1,57 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import Image from 'next/image';
-import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import type { Tattoo } from '@/lib/portfolio-data';
-import { cn } from '@/lib/utils';
-import { CustomButton } from '../ui/custom-button';
+import { Carousel, CarouselContent, CarouselItem } from '@/components/ui/carousel';
+import Autoplay from 'embla-carousel-autoplay';
 
 type PortfolioGalleryProps = {
   tattoos: Tattoo[];
 };
 
-const styles = ['todos', 'realismo', 'minimalista', 'old school', 'fine line', 'mandala', 'aquarela'] as const;
-type FilterStyle = typeof styles[number];
-
 export default function PortfolioGallery({ tattoos }: PortfolioGalleryProps) {
-  const [filter, setFilter] = useState<FilterStyle>('todos');
   const [selectedImage, setSelectedImage] = useState<Tattoo | null>(null);
-
-  const filteredTattoos = filter === 'todos' ? tattoos : tattoos.filter((t) => t.style === filter);
+  const plugin = useRef(Autoplay({ delay: 3000, stopOnInteraction: true }));
 
   return (
     <div data-grab="true">
-      <div className="flex justify-center flex-wrap gap-2 mb-8">
-        {styles.map((style) => (
-          filter === style ? (
-            <Button
-              key={style}
-              variant='default'
-              onClick={() => setFilter(style)}
-              className="capitalize"
-            >
-              {style}
-            </Button>
-          ) : (
-            <CustomButton
-              key={style}
-              onClick={() => setFilter(style)}
-              className="capitalize"
-            >
-              {style}
-            </CustomButton>
-          )
-        ))}
-      </div>
-
-      <div className="grid grid-cols-2 gap-4">
-        {filteredTattoos.map((tattoo) => (
-          <Card
-            key={tattoo.id}
-            className="overflow-hidden cursor-pointer group border-2 border-transparent hover:border-primary transition-all duration-300"
-            onClick={() => setSelectedImage(tattoo)}
-          >
-            <CardContent className="p-0">
-              <div className="aspect-square relative">
-                <Image
-                  src={tattoo.src}
-                  alt={tattoo.alt}
-                  fill
-                  sizes="(max-width: 768px) 50vw, 50vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
-                  data-ai-hint={tattoo.aiHint}
-                />
-              </div>
-            </CardContent>
-          </Card>
-        ))}
-      </div>
+      <Carousel
+        plugins={[plugin.current]}
+        opts={{
+          align: 'start',
+          loop: true,
+        }}
+        className="w-full"
+        onMouseEnter={plugin.current.stop}
+        onMouseLeave={plugin.current.reset}
+      >
+        <CarouselContent>
+          {tattoos.map((tattoo) => (
+            <CarouselItem key={tattoo.id} className="basis-full sm:basis-1/2 md:basis-1/3 lg:basis-1/4">
+              <Card
+                className="overflow-hidden cursor-pointer group border-2 border-transparent hover:border-primary transition-all duration-300"
+                onClick={() => setSelectedImage(tattoo)}
+              >
+                <CardContent className="p-0">
+                  <div className="aspect-square relative">
+                    <Image
+                      src={tattoo.src}
+                      alt={tattoo.alt}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                      className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      data-ai-hint={tattoo.aiHint}
+                    />
+                  </div>
+                </CardContent>
+              </Card>
+            </CarouselItem>
+          ))}
+        </CarouselContent>
+      </Carousel>
 
       <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
         <DialogContent className="max-w-3xl p-2 bg-card border-primary">
