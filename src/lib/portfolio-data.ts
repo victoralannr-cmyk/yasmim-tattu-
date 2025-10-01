@@ -44,7 +44,7 @@ export const portfolioImages: Tattoo[] = [
     height: 1080
   },
   { 
-    id: '4', style: 'fine line', 
+    id: '4', style: 'aquarela', 
     src: 'https://i.postimg.cc/5y6r96Nr/Captura-de-tela-2025-09-30-133224.png',
     alt: 'Tatuagem estilo aquarela', 
     aiHint: 'watercolor tattoo',
@@ -91,4 +91,40 @@ export const portfolioImages: Tattoo[] = [
     width: 1080,
     height: 1350
   },
+  {
+    id: '10',
+    style: 'realismo',
+    src: 'https://images.unsplash.com/photo-1599446009958-3b1a204c3ce4?w=800&q=80',
+    alt: 'Tatuagem de tigre realista no braço',
+    aiHint: 'tiger tattoo',
+    width: 800,
+    height: 1000
+  },
+  {
+    id: '11',
+    style: 'fine line',
+    src: 'https://images.unsplash.com/photo-1616445582938-09a8a38183a8?w=800&q=80',
+    alt: 'Tatuagem fine line de uma flor no pulso',
+    aiHint: 'flower tattoo',
+    width: 800,
+    height: 1200
+  },
+  {
+    id: '12',
+    style: 'old school',
+    src: 'https://images.unsplash.com/photo-1583088622155-23f82a7406a1?w=800&q=80',
+    alt: 'Tatuagem old school de uma adaga e uma rosa',
+    aiHint: 'dagger rose',
+    width: 800,
+    height: 1000
+  },
+  {
+    id: '13',
+    style: 'aquarela',
+    src: 'https://images.unsplash.com/photo-1621873495862-1a1de0995c26?w=800&q=80',
+    alt: 'Tatuagem em aquarela de um pássaro',
+    aiHint: 'bird tattoo',
+    width: 800,
+    height: 1200
+  }
 ];
