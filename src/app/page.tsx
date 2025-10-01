@@ -135,10 +135,9 @@ export default function Home() {
           </div>
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="text-center md:text-left">
-              {/* Espaço para descrição */}
-              <h2 className="text-3xl font-headline text-primary mb-4">Nossos Serviços</h2>
+              <h2 className="text-3xl font-headline text-primary mb-4">Nosso Espaço</h2>
                 <p className="text-muted-foreground mb-4">
-                  Aqui você pode adicionar uma descrição sobre seus serviços. Fale sobre seus estilos, o processo de criação e o que os clientes podem esperar ao agendar uma sessão com você.
+                  Um ambiente pensado para sua segurança e conforto. Nosso estúdio segue rigorosos padrões de higiene e oferece um espaço acolhedor para que você se sinta à vontade durante todo o processo de criação da sua tatuagem.
                 </p>
                  <Button asChild className="mt-6 bg-primary hover:bg-primary/90 text-primary-foreground font-bold rounded-full px-8">
                     <Link href="/agendamento">Agende sua sessão</Link>
